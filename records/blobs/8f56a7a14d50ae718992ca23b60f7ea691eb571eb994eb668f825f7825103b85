@@ -1,0 +1,9 @@
+import test from "node:test"
+import assert from "node:assert/strict"
+import {execFileSync} from "node:child_process"
+test("balances and nonce",()=>{
+ const run=(...args)=>execFileSync("./node-demo",args,{encoding:"utf8",stdio:"pipe"}).trim()
+ assert.equal(run("credit:0:50","send:0:1:12","balance:0","balance:1","nonce:0"),"38\n12\n1")
+ assert.throws(()=>run("send:1:0:1"))
+ assert.throws(()=>run("credit:0:"+((1n<<256n)-1n),"credit:0:1"))
+})

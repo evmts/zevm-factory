@@ -1,0 +1,23 @@
+import test from "node:test"
+import assert from "node:assert/strict"
+import {execFileSync} from "node:child_process"
+import {writeFileSync} from "node:fs"
+test("standalone ports and ledger input types",()=>{
+ const run=(cmd,...args)=>execFileSync(cmd,args,{stdio:"pipe"})
+ if(process.platform!=="darwin")return void run("zig","test","src/contracts.zig","-O","ReleaseSmall")
+ run("zig","test","src/contracts.zig","-O","ReleaseSmall","-fno-emit-bin")
+ writeFileSync("check-ports.zig",`const c=@import("src/contracts.zig");
+pub fn main() !void {
+ if(try c.amount("42")!=42)return error.WrongAmount;
+ if(c.index("16")) |_| {return error.BadIndex;}else|err|{if(err!=error.UnknownAccount)return err;}
+ comptime {
+   for (@typeInfo(c).@"struct".decls) |d|{
+    const t=@field(c,d.name);
+    if(@TypeOf(t)==type and !@hasDecl(t,"invoke")) @compileError("Missing port method");
+   }
+ }
+}`)
+ run("zig","build-obj","check-ports.zig","-O","ReleaseSmall","-lc","-fcompiler-rt","-femit-bin=ports.o")
+ run("/usr/bin/cc","ports.o","-o","port-audit")
+ run("./port-audit")
+})

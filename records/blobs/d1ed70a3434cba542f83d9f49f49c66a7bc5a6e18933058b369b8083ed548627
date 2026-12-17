@@ -1,0 +1,11 @@
+const std = @import("std");
+pub fn amount(text: []const u8) !u256 {
+    if (text.len == 0) return error.Empty;
+    for (text) |c| if (!std.ascii.isDigit(c)) return error.BadDigit;
+    return std.fmt.parseInt(u256, text, 10);
+}
+pub fn index(text: []const u8) !usize {
+    const n = try amount(text);
+    if (n >= 16) return error.UnknownAccount;
+    return @intCast(n);
+}

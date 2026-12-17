@@ -1,0 +1,33 @@
+const std = @import("std");
+const Chain = @import("chain.zig").Chain;
+const c = @import("contracts.zig");
+fn show(n: u256) !void {
+    var buf: [84]u8 = undefined;
+    const line = try std.fmt.bufPrint(&buf, "{d}\n", .{n});
+    try std.fs.File.stdout().writeAll(line);
+}
+pub fn main() !void {
+    const alloc = std.heap.page_allocator;
+    const args = try std.process.argsAlloc(alloc);
+    defer std.process.argsFree(alloc, args);
+    var chain = Chain{};
+    var chain_id: u256 = 31337;
+    for (args[1..], 0..) |arg, k| {
+        if (k == 0 and std.mem.startsWith(u8, arg, "--chain=")) {
+            chain_id = try c.amount(arg[8..]);
+            continue;
+        }
+        var it = std.mem.splitScalar(u8, arg, ':');
+        const op = it.next().?;
+        if (std.mem.eql(u8, op, "credit")) {
+            const i = try c.index(it.next() orelse return error.MissingIndex);
+            try chain.ledger.credit(i, try c.amount(it.next() orelse return error.MissingAmount));
+        } else if (std.mem.eql(u8, op, "send")) {
+            const i = try c.index(it.next() orelse return error.MissingIndex);
+            const j = try c.index(it.next() orelse return error.MissingIndex);
+            try chain.ledger.send(i, j, try c.amount(it.next() orelse return error.MissingAmount));
+            try chain.mine();
+        } else if (std.mem.eql(u8, op, "balance")) try show(chain.ledger.balances[try c.index(it.next() orelse return error.MissingIndex)]) else if (std.mem.eql(u8, op, "nonce")) try show(chain.ledger.nonces[try c.index(it.next() orelse return error.MissingIndex)]) else if (std.mem.eql(u8, op, "mine")) try chain.mine() else if (std.mem.eql(u8, op, "height")) try show(chain.height) else if (std.mem.eql(u8, op, "snapshot")) chain.snapshot() else if (std.mem.eql(u8, op, "revert")) try chain.revert() else if (std.mem.eql(u8, op, "chainid")) try show(chain_id) else return error.UnknownCommand;
+        if (it.next() != null) return error.TooManyArguments;
+    }
+}

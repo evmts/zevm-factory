@@ -1,0 +1,1778 @@
+{
+  "format": "smithers-product-factory-seed/v1",
+  "factoryVersion": "smithers-product-factory/v1",
+  "entries": {
+    "key1_0bb35ee4b866cebaf1cb8db6265f97b3df73e1c0a844b50ce28b4ada380fab74": {
+      "stepKey": "key1_0bb35ee4b866cebaf1cb8db6265f97b3df73e1c0a844b50ce28b4ada380fab74",
+      "stepId": "chain-doc",
+      "action": "zevm/chain-doc",
+      "language": "language-independent",
+      "provider": "local",
+      "model": "markdown-v1",
+      "tools": [],
+      "recordedRunId": "flows.companion/generation/6895f16efb89defd1753504c52d4b557d5c6c4de451b908e4e38fda096ffb531",
+      "recordedEventSeq": 6,
+      "createdAtMs": 1797489766782,
+      "outputs": [
+        {
+          "path": "docs/chain.md",
+          "sha256": "3fbe8205eb6d0706b095009cce741cc4554be3c3ab595a91cb6a2cce671c1b2d"
+        }
+      ],
+      "meta": {
+        "stepKey": "key1_0bb35ee4b866cebaf1cb8db6265f97b3df73e1c0a844b50ce28b4ada380fab74",
+        "stepId": "chain-doc",
+        "action": "zevm/chain-doc",
+        "language": "language-independent",
+        "provider": "local",
+        "model": "markdown-v1",
+        "tools": [],
+        "promptSha256": "f8fff88b1fe7ceb1e9e9ba888e9166519f571041a201671028a108804c36545c",
+        "systemSha256": "6f20ae7bda4c4237b01dbc71a4707e14bfbf781b3325b6b8c2f674a324238d60",
+        "taskSha256": "ceafa668e77aa42cb895ea2b1f4fe3da3c0b235d6f7f674a8c99faba7d3578b3",
+        "inputs": [
+          {
+            "path": "docs/contracts.md",
+            "sha256": "055627878d63bebf742deca140d2628635d45747127b04a3bdde741d1849dd12"
+          }
+        ],
+        "evidenceDigest": "c840da5f290f3bbe96997dfe5d1c160a727f451ba9319ebabcd42f4e1aa6b623",
+        "receiptDigest": "4c5cb2482b93b700a16343f9175831ce569f389c9260e1eb8f6aa5c80b9e5fb2",
+        "recipeDigest": "098b6aff715f7ea546dc8affb76f65e4dd5b5838cb6241b779eda35102161f4b",
+        "outputsDigest": "eb3b689d4c496cce0b9b6f532faf7cf3f20bf846d93d14d7fbb56f34bec32fc4"
+      },
+      "evidence": {
+        "version": 1,
+        "executionId": "product-zig-d8a03d6c-70bf-4848-a4f6-e7bdf2b1ff1a",
+        "generation": {
+          "version": 1,
+          "executionId": "product-zig-d8a03d6c-70bf-4848-a4f6-e7bdf2b1ff1a",
+          "action": "zevm/chain-doc",
+          "model": "markdown-v1",
+          "promptSha256": "f8fff88b1fe7ceb1e9e9ba888e9166519f571041a201671028a108804c36545c",
+          "taskSha256": "ceafa668e77aa42cb895ea2b1f4fe3da3c0b235d6f7f674a8c99faba7d3578b3",
+          "systemSha256": "6f20ae7bda4c4237b01dbc71a4707e14bfbf781b3325b6b8c2f674a324238d60",
+          "inputs": [
+            {
+              "path": "docs/contracts.md",
+              "sha256": "055627878d63bebf742deca140d2628635d45747127b04a3bdde741d1849dd12"
+            }
+          ],
+          "outputs": [
+            {
+              "path": "docs/chain.md",
+              "sha256": "3fbe8205eb6d0706b095009cce741cc4554be3c3ab595a91cb6a2cce671c1b2d"
+            }
+          ],
+          "origin": {
+            "executionId": "product-zig-d8a03d6c-70bf-4848-a4f6-e7bdf2b1ff1a",
+            "reused": false,
+            "priorReceiptDigest": null
+          },
+          "recipeDigest": "098b6aff715f7ea546dc8affb76f65e4dd5b5838cb6241b779eda35102161f4b",
+          "outputsDigest": "eb3b689d4c496cce0b9b6f532faf7cf3f20bf846d93d14d7fbb56f34bec32fc4",
+          "receiptDigest": "4c5cb2482b93b700a16343f9175831ce569f389c9260e1eb8f6aa5c80b9e5fb2"
+        },
+        "repairs": [],
+        "checks": [],
+        "effectiveOutputs": [
+          {
+            "path": "docs/chain.md",
+            "sha256": "3fbe8205eb6d0706b095009cce741cc4554be3c3ab595a91cb6a2cce671c1b2d"
+          }
+        ],
+        "effectiveOutputsDigest": "eb3b689d4c496cce0b9b6f532faf7cf3f20bf846d93d14d7fbb56f34bec32fc4",
+        "status": "unverified",
+        "evidenceDigest": "c840da5f290f3bbe96997dfe5d1c160a727f451ba9319ebabcd42f4e1aa6b623"
+      },
+      "entryDigest": "ca6f3ed44dc66b3b08f4296a0ba5e45917d605b00a68d4878be147d3bb46e162"
+    },
+    "key1_211e00fd371982c5d689a9962338cacdee25d4cdf083c85f61ca327a9dfb8834": {
+      "stepKey": "key1_211e00fd371982c5d689a9962338cacdee25d4cdf083c85f61ca327a9dfb8834",
+      "stepId": "integration",
+      "action": "zevm/integration",
+      "language": "zig",
+      "provider": "interactive",
+      "model": "codex-session",
+      "tools": [],
+      "recordedRunId": "flows.companion/generation/6895f16efb89defd1753504c52d4b557d5c6c4de451b908e4e38fda096ffb531",
+      "recordedEventSeq": 11,
+      "createdAtMs": 1797489766878,
+      "outputs": [
+        {
+          "path": "src/main.zig",
+          "sha256": "46a363d73fbc155465a5ce525a8c7dfb16a60828bf49ce44fed7621102acd498"
+        }
+      ],
+      "meta": {
+        "stepKey": "key1_211e00fd371982c5d689a9962338cacdee25d4cdf083c85f61ca327a9dfb8834",
+        "stepId": "integration",
+        "action": "zevm/integration",
+        "language": "zig",
+        "provider": "interactive",
+        "model": "codex-session",
+        "tools": [],
+        "promptSha256": "a77f9bde201de01031f0954457bfce111e0c586a1283df894c98725712aab94a",
+        "systemSha256": "6f20ae7bda4c4237b01dbc71a4707e14bfbf781b3325b6b8c2f674a324238d60",
+        "taskSha256": "0b1ebaf5223cddc7bd41f42aaa5e401119435cb91c18d4adbbdc3081f50e34d1",
+        "inputs": [
+          {
+            "path": "docs/integration.md",
+            "sha256": "6c1ed05c4fda65c1e698ade7c64818778d4c1bd0d3fbbee839dd744999b8742d"
+          },
+          {
+            "path": "src/contracts.zig",
+            "sha256": "d1ed70a3434cba542f83d9f49f49c66a7bc5a6e18933058b369b8083ed548627"
+          },
+          {
+            "path": "tests/integration.test.mjs",
+            "sha256": "aae094f4d3e3825797548d938f7045426c934d21d46c0fafab1d3bbed428ab41"
+          }
+        ],
+        "evidenceDigest": "efc6546fdf66a9c171bc8b88c483f6b0981e2dc354091b194ed9070952622428",
+        "receiptDigest": "94e46980f0c35d0f001422d4d6376c3dae2d311e035ad1fd80e7e27bbc32958d",
+        "recipeDigest": "74c765e027cc8e8b55612ef638e26f70c3be0c6eccab855f2b8de0f591da5403",
+        "outputsDigest": "a91284ef10130809a57f8f0cc86beea4b698b736debbf4aeb843612bd33c3227"
+      },
+      "evidence": {
+        "version": 1,
+        "executionId": "product-zig-d8a03d6c-70bf-4848-a4f6-e7bdf2b1ff1a",
+        "generation": {
+          "version": 1,
+          "executionId": "product-zig-d8a03d6c-70bf-4848-a4f6-e7bdf2b1ff1a",
+          "action": "zevm/integration",
+          "model": "codex-session",
+          "promptSha256": "a77f9bde201de01031f0954457bfce111e0c586a1283df894c98725712aab94a",
+          "taskSha256": "0b1ebaf5223cddc7bd41f42aaa5e401119435cb91c18d4adbbdc3081f50e34d1",
+          "systemSha256": "6f20ae7bda4c4237b01dbc71a4707e14bfbf781b3325b6b8c2f674a324238d60",
+          "inputs": [
+            {
+              "path": "docs/integration.md",
+              "sha256": "6c1ed05c4fda65c1e698ade7c64818778d4c1bd0d3fbbee839dd744999b8742d"
+            },
+            {
+              "path": "src/contracts.zig",
+              "sha256": "d1ed70a3434cba542f83d9f49f49c66a7bc5a6e18933058b369b8083ed548627"
+            },
+            {
+              "path": "tests/integration.test.mjs",
+              "sha256": "aae094f4d3e3825797548d938f7045426c934d21d46c0fafab1d3bbed428ab41"
+            }
+          ],
+          "outputs": [
+            {
+              "path": "src/main.zig",
+              "sha256": "46a363d73fbc155465a5ce525a8c7dfb16a60828bf49ce44fed7621102acd498"
+            }
+          ],
+          "origin": {
+            "executionId": "product-zig-d8a03d6c-70bf-4848-a4f6-e7bdf2b1ff1a",
+            "reused": false,
+            "priorReceiptDigest": null
+          },
+          "recipeDigest": "74c765e027cc8e8b55612ef638e26f70c3be0c6eccab855f2b8de0f591da5403",
+          "outputsDigest": "a91284ef10130809a57f8f0cc86beea4b698b736debbf4aeb843612bd33c3227",
+          "receiptDigest": "94e46980f0c35d0f001422d4d6376c3dae2d311e035ad1fd80e7e27bbc32958d"
+        },
+        "repairs": [],
+        "checks": [],
+        "effectiveOutputs": [
+          {
+            "path": "src/main.zig",
+            "sha256": "46a363d73fbc155465a5ce525a8c7dfb16a60828bf49ce44fed7621102acd498"
+          }
+        ],
+        "effectiveOutputsDigest": "a91284ef10130809a57f8f0cc86beea4b698b736debbf4aeb843612bd33c3227",
+        "status": "unverified",
+        "evidenceDigest": "efc6546fdf66a9c171bc8b88c483f6b0981e2dc354091b194ed9070952622428"
+      },
+      "entryDigest": "270e77a00d3c286d3b2dfa8d9253d0f8c9f660e39f4f8695f5d6a63297b7a116"
+    },
+    "key1_2b06a90454cf6d74586696216e22d5179305c13d26e9021ff37f969cf8a976d1": {
+      "stepKey": "key1_2b06a90454cf6d74586696216e22d5179305c13d26e9021ff37f969cf8a976d1",
+      "stepId": "contracts",
+      "action": "zevm/contracts",
+      "language": "zig",
+      "provider": "interactive",
+      "model": "codex-session",
+      "tools": [],
+      "recordedRunId": "flows.companion/generation/9d44be805f88f7775def4aaeb659c7bcbb583f13df435dd40a7e28f63fec9929",
+      "recordedEventSeq": 2,
+      "createdAtMs": 1797490321823,
+      "outputs": [
+        {
+          "path": "src/contracts.zig",
+          "sha256": "f50a96084b8272a65804b2f12600729d028ec1c413c9f4015f77d1878b59358c"
+        }
+      ],
+      "meta": {
+        "stepKey": "key1_2b06a90454cf6d74586696216e22d5179305c13d26e9021ff37f969cf8a976d1",
+        "stepId": "contracts",
+        "action": "zevm/contracts",
+        "language": "zig",
+        "provider": "interactive",
+        "model": "codex-session",
+        "tools": [],
+        "promptSha256": "a0f775a49183c679b53394da1a1adc0854671c79c3cb86d1fa112c1f6759ef5e",
+        "systemSha256": "6f20ae7bda4c4237b01dbc71a4707e14bfbf781b3325b6b8c2f674a324238d60",
+        "taskSha256": "1618b259b0bffde3f8c4f28d8f5c34f67298ddffe2c16f06d9f32329aba829f0",
+        "inputs": [
+          {
+            "path": "docs/contracts.md",
+            "sha256": "0d5c320a5f2ef82baca401336d7a86da1e4540f2812d47eb0a58685bba450bce"
+          },
+          {
+            "path": "tests/contracts.test.mjs",
+            "sha256": "a3d7b1d23a9277d336b96d434a3ea4b8e3a6f059d1d403265d1d02d512342c55"
+          }
+        ],
+        "evidenceDigest": "5d1203b1c7141a9e4df0acf48a4740184bb6760778cc668ac97185c87a480e8f",
+        "receiptDigest": "b12b2b241b2f25727ea2403bdbb9600815c1dde77a15c7256045fe35ab4d367f",
+        "recipeDigest": "6c5df6a75e11ca788d2141d20c3f3228c9761ce311d4806a18a97ddab8423fc5",
+        "outputsDigest": "e55958e68e4de1ed3457e3bc1265a80866498d53f394d017c945731c7ee72b6f"
+      },
+      "evidence": {
+        "version": 1,
+        "executionId": "product-zig-f21adc11-f603-4c7d-b980-8dc1850a907b",
+        "generation": {
+          "version": 1,
+          "executionId": "product-zig-f21adc11-f603-4c7d-b980-8dc1850a907b",
+          "action": "zevm/contracts",
+          "model": "codex-session",
+          "promptSha256": "a0f775a49183c679b53394da1a1adc0854671c79c3cb86d1fa112c1f6759ef5e",
+          "taskSha256": "1618b259b0bffde3f8c4f28d8f5c34f67298ddffe2c16f06d9f32329aba829f0",
+          "systemSha256": "6f20ae7bda4c4237b01dbc71a4707e14bfbf781b3325b6b8c2f674a324238d60",
+          "inputs": [
+            {
+              "path": "docs/contracts.md",
+              "sha256": "0d5c320a5f2ef82baca401336d7a86da1e4540f2812d47eb0a58685bba450bce"
+            },
+            {
+              "path": "tests/contracts.test.mjs",
+              "sha256": "a3d7b1d23a9277d336b96d434a3ea4b8e3a6f059d1d403265d1d02d512342c55"
+            }
+          ],
+          "outputs": [
+            {
+              "path": "src/contracts.zig",
+              "sha256": "f50a96084b8272a65804b2f12600729d028ec1c413c9f4015f77d1878b59358c"
+            }
+          ],
+          "origin": {
+            "executionId": "product-zig-f21adc11-f603-4c7d-b980-8dc1850a907b",
+            "reused": false,
+            "priorReceiptDigest": null
+          },
+          "recipeDigest": "6c5df6a75e11ca788d2141d20c3f3228c9761ce311d4806a18a97ddab8423fc5",
+          "outputsDigest": "e55958e68e4de1ed3457e3bc1265a80866498d53f394d017c945731c7ee72b6f",
+          "receiptDigest": "b12b2b241b2f25727ea2403bdbb9600815c1dde77a15c7256045fe35ab4d367f"
+        },
+        "repairs": [],
+        "checks": [],
+        "effectiveOutputs": [
+          {
+            "path": "src/contracts.zig",
+            "sha256": "f50a96084b8272a65804b2f12600729d028ec1c413c9f4015f77d1878b59358c"
+          }
+        ],
+        "effectiveOutputsDigest": "e55958e68e4de1ed3457e3bc1265a80866498d53f394d017c945731c7ee72b6f",
+        "status": "unverified",
+        "evidenceDigest": "5d1203b1c7141a9e4df0acf48a4740184bb6760778cc668ac97185c87a480e8f"
+      },
+      "entryDigest": "5d274a413cd5ea913993a2c83411405d275296762c9e41f520df69c1f384106c"
+    },
+    "key1_4a29a671afc6addc587c1ca9efcb52c29470746addc460f5d1bbf72aedf04e60": {
+      "stepKey": "key1_4a29a671afc6addc587c1ca9efcb52c29470746addc460f5d1bbf72aedf04e60",
+      "stepId": "integration-test",
+      "action": "zevm/integration-test",
+      "language": "zig",
+      "provider": "interactive",
+      "model": "codex-session",
+      "tools": [],
+      "recordedRunId": "flows.companion/generation/85d030b6facf0a3b14cdcd8bafaee8b2ce8172159af0755450423a0f83698f69",
+      "recordedEventSeq": 11,
+      "createdAtMs": 1797489767497,
+      "outputs": [
+        {
+          "path": "tests/integration.test.mjs",
+          "sha256": "dc7ed28317b4e26f62e20115d94553daed8cb1a884d2102a5c445fee951652b3"
+        }
+      ],
+      "meta": {
+        "stepKey": "key1_4a29a671afc6addc587c1ca9efcb52c29470746addc460f5d1bbf72aedf04e60",
+        "stepId": "integration-test",
+        "action": "zevm/integration-test",
+        "language": "zig",
+        "provider": "interactive",
+        "model": "codex-session",
+        "tools": [],
+        "promptSha256": "7d57dcf4c4b990cf214c210d617fee78301bd0c173f24826991344bf633b12e3",
+        "systemSha256": "6f20ae7bda4c4237b01dbc71a4707e14bfbf781b3325b6b8c2f674a324238d60",
+        "taskSha256": "1498dc98c30e4d986cd038b4bbca10d24cf2e4bdc893f29133f45d233e4c6acc",
+        "inputs": [
+          {
+            "path": "docs/integration.md",
+            "sha256": "1fef2bc5c328a3367ff80b1a27cc3b9e3972a47ee2c6e608588c0872e4b22c69"
+          },
+          {
+            "path": "src/contracts.zig",
+            "sha256": "d1ed70a3434cba542f83d9f49f49c66a7bc5a6e18933058b369b8083ed548627"
+          }
+        ],
+        "evidenceDigest": "1be7875acf2a3f41892df1ae47c08fe5636d893e183dece3bec71097e8b5dc7d",
+        "receiptDigest": "a509868182f654e65cc2c2d46fecfb21f069908f9d35cd4a34ee5c887b9e0e9c",
+        "recipeDigest": "856867ce3b83b6e27da6c524e4d4b859e111b7b35c93b7b9b1dcb75dc0240a54",
+        "outputsDigest": "32bce122a09370a019a85876a69ba83deeb81df4dd968fde3541ac28baa28f15"
+      },
+      "evidence": {
+        "version": 1,
+        "executionId": "product-zig-6f7895db-077d-40ee-944d-23175accaeaa",
+        "generation": {
+          "version": 1,
+          "executionId": "product-zig-6f7895db-077d-40ee-944d-23175accaeaa",
+          "action": "zevm/integration-test",
+          "model": "codex-session",
+          "promptSha256": "7d57dcf4c4b990cf214c210d617fee78301bd0c173f24826991344bf633b12e3",
+          "taskSha256": "1498dc98c30e4d986cd038b4bbca10d24cf2e4bdc893f29133f45d233e4c6acc",
+          "systemSha256": "6f20ae7bda4c4237b01dbc71a4707e14bfbf781b3325b6b8c2f674a324238d60",
+          "inputs": [
+            {
+              "path": "docs/integration.md",
+              "sha256": "1fef2bc5c328a3367ff80b1a27cc3b9e3972a47ee2c6e608588c0872e4b22c69"
+            },
+            {
+              "path": "src/contracts.zig",
+              "sha256": "d1ed70a3434cba542f83d9f49f49c66a7bc5a6e18933058b369b8083ed548627"
+            }
+          ],
+          "outputs": [
+            {
+              "path": "tests/integration.test.mjs",
+              "sha256": "dc7ed28317b4e26f62e20115d94553daed8cb1a884d2102a5c445fee951652b3"
+            }
+          ],
+          "origin": {
+            "executionId": "product-zig-6f7895db-077d-40ee-944d-23175accaeaa",
+            "reused": false,
+            "priorReceiptDigest": null
+          },
+          "recipeDigest": "856867ce3b83b6e27da6c524e4d4b859e111b7b35c93b7b9b1dcb75dc0240a54",
+          "outputsDigest": "32bce122a09370a019a85876a69ba83deeb81df4dd968fde3541ac28baa28f15",
+          "receiptDigest": "a509868182f654e65cc2c2d46fecfb21f069908f9d35cd4a34ee5c887b9e0e9c"
+        },
+        "repairs": [],
+        "checks": [],
+        "effectiveOutputs": [
+          {
+            "path": "tests/integration.test.mjs",
+            "sha256": "dc7ed28317b4e26f62e20115d94553daed8cb1a884d2102a5c445fee951652b3"
+          }
+        ],
+        "effectiveOutputsDigest": "32bce122a09370a019a85876a69ba83deeb81df4dd968fde3541ac28baa28f15",
+        "status": "unverified",
+        "evidenceDigest": "1be7875acf2a3f41892df1ae47c08fe5636d893e183dece3bec71097e8b5dc7d"
+      },
+      "entryDigest": "4dc7a8f3a06f8e45fa9d30b557faa9378a391c669742900e29c354566b59823d"
+    },
+    "key1_547ea27d3e1f75d7419a17a310cad6198d4a965154f94e9a16232a2ae3f51389": {
+      "stepKey": "key1_547ea27d3e1f75d7419a17a310cad6198d4a965154f94e9a16232a2ae3f51389",
+      "stepId": "contracts",
+      "action": "zevm/contracts",
+      "language": "zig",
+      "provider": "interactive",
+      "model": "codex-session",
+      "tools": [],
+      "recordedRunId": "flows.companion/generation/6895f16efb89defd1753504c52d4b557d5c6c4de451b908e4e38fda096ffb531",
+      "recordedEventSeq": 2,
+      "createdAtMs": 1797489766760,
+      "outputs": [
+        {
+          "path": "src/contracts.zig",
+          "sha256": "d1ed70a3434cba542f83d9f49f49c66a7bc5a6e18933058b369b8083ed548627"
+        }
+      ],
+      "meta": {
+        "stepKey": "key1_547ea27d3e1f75d7419a17a310cad6198d4a965154f94e9a16232a2ae3f51389",
+        "stepId": "contracts",
+        "action": "zevm/contracts",
+        "language": "zig",
+        "provider": "interactive",
+        "model": "codex-session",
+        "tools": [],
+        "promptSha256": "43507d36bc0bf371aca585b41b1e1ce73d8812c82bd482f02fc77739cff031c9",
+        "systemSha256": "6f20ae7bda4c4237b01dbc71a4707e14bfbf781b3325b6b8c2f674a324238d60",
+        "taskSha256": "1618b259b0bffde3f8c4f28d8f5c34f67298ddffe2c16f06d9f32329aba829f0",
+        "inputs": [
+          {
+            "path": "docs/contracts.md",
+            "sha256": "055627878d63bebf742deca140d2628635d45747127b04a3bdde741d1849dd12"
+          },
+          {
+            "path": "tests/contracts.test.mjs",
+            "sha256": "a6218a8383d73e2b8df1e6bef2c546400f0a0e3a20ee334c9a52e4d605cc7cd4"
+          }
+        ],
+        "evidenceDigest": "5f9af5e29b76eee14f244911c53a4f36bf1a1b319421852f194f7dd811c21e0d",
+        "receiptDigest": "5867c30c8554ac72b20a39a3c02f9b1a8185ba9284a4e04205fa6633125a5ecb",
+        "recipeDigest": "ef30d9dc2c9aa8bc9a21b0b8dbbb72aa88a139ccef7348468edceebedd1696d9",
+        "outputsDigest": "cd7f2aa49e68ac4e96afdda7fe6a7955716e90b9dc4452c141cd8dd3df27f3f4"
+      },
+      "evidence": {
+        "version": 1,
+        "executionId": "product-zig-d8a03d6c-70bf-4848-a4f6-e7bdf2b1ff1a",
+        "generation": {
+          "version": 1,
+          "executionId": "product-zig-d8a03d6c-70bf-4848-a4f6-e7bdf2b1ff1a",
+          "action": "zevm/contracts",
+          "model": "codex-session",
+          "promptSha256": "43507d36bc0bf371aca585b41b1e1ce73d8812c82bd482f02fc77739cff031c9",
+          "taskSha256": "1618b259b0bffde3f8c4f28d8f5c34f67298ddffe2c16f06d9f32329aba829f0",
+          "systemSha256": "6f20ae7bda4c4237b01dbc71a4707e14bfbf781b3325b6b8c2f674a324238d60",
+          "inputs": [
+            {
+              "path": "docs/contracts.md",
+              "sha256": "055627878d63bebf742deca140d2628635d45747127b04a3bdde741d1849dd12"
+            },
+            {
+              "path": "tests/contracts.test.mjs",
+              "sha256": "a6218a8383d73e2b8df1e6bef2c546400f0a0e3a20ee334c9a52e4d605cc7cd4"
+            }
+          ],
+          "outputs": [
+            {
+              "path": "src/contracts.zig",
+              "sha256": "d1ed70a3434cba542f83d9f49f49c66a7bc5a6e18933058b369b8083ed548627"
+            }
+          ],
+          "origin": {
+            "executionId": "product-zig-d8a03d6c-70bf-4848-a4f6-e7bdf2b1ff1a",
+            "reused": false,
+            "priorReceiptDigest": null
+          },
+          "recipeDigest": "ef30d9dc2c9aa8bc9a21b0b8dbbb72aa88a139ccef7348468edceebedd1696d9",
+          "outputsDigest": "cd7f2aa49e68ac4e96afdda7fe6a7955716e90b9dc4452c141cd8dd3df27f3f4",
+          "receiptDigest": "5867c30c8554ac72b20a39a3c02f9b1a8185ba9284a4e04205fa6633125a5ecb"
+        },
+        "repairs": [],
+        "checks": [],
+        "effectiveOutputs": [
+          {
+            "path": "src/contracts.zig",
+            "sha256": "d1ed70a3434cba542f83d9f49f49c66a7bc5a6e18933058b369b8083ed548627"
+          }
+        ],
+        "effectiveOutputsDigest": "cd7f2aa49e68ac4e96afdda7fe6a7955716e90b9dc4452c141cd8dd3df27f3f4",
+        "status": "unverified",
+        "evidenceDigest": "5f9af5e29b76eee14f244911c53a4f36bf1a1b319421852f194f7dd811c21e0d"
+      },
+      "entryDigest": "ad21195dc1b59ee3d8e4cbdb13ed2a5464efda3b1ea2fd4553bf391957496370"
+    },
+    "key1_5a9eff2cec9f060da95898eda95f62833f581df8a92c54a9b58993795c8f26c9": {
+      "stepKey": "key1_5a9eff2cec9f060da95898eda95f62833f581df8a92c54a9b58993795c8f26c9",
+      "stepId": "integration-test",
+      "action": "zevm/integration-test",
+      "language": "zig",
+      "provider": "interactive",
+      "model": "codex-session",
+      "tools": [],
+      "recordedRunId": "flows.companion/generation/6895f16efb89defd1753504c52d4b557d5c6c4de451b908e4e38fda096ffb531",
+      "recordedEventSeq": 7,
+      "createdAtMs": 1797489766828,
+      "outputs": [
+        {
+          "path": "tests/integration.test.mjs",
+          "sha256": "aae094f4d3e3825797548d938f7045426c934d21d46c0fafab1d3bbed428ab41"
+        }
+      ],
+      "meta": {
+        "stepKey": "key1_5a9eff2cec9f060da95898eda95f62833f581df8a92c54a9b58993795c8f26c9",
+        "stepId": "integration-test",
+        "action": "zevm/integration-test",
+        "language": "zig",
+        "provider": "interactive",
+        "model": "codex-session",
+        "tools": [],
+        "promptSha256": "839dfddbef9a18a27eb53eb95682ff147f21e4de5eb015e6f19d3eaae8a39136",
+        "systemSha256": "6f20ae7bda4c4237b01dbc71a4707e14bfbf781b3325b6b8c2f674a324238d60",
+        "taskSha256": "1498dc98c30e4d986cd038b4bbca10d24cf2e4bdc893f29133f45d233e4c6acc",
+        "inputs": [
+          {
+            "path": "docs/integration.md",
+            "sha256": "6c1ed05c4fda65c1e698ade7c64818778d4c1bd0d3fbbee839dd744999b8742d"
+          },
+          {
+            "path": "src/contracts.zig",
+            "sha256": "d1ed70a3434cba542f83d9f49f49c66a7bc5a6e18933058b369b8083ed548627"
+          }
+        ],
+        "evidenceDigest": "b823649dd0d439d916bc5b1d1cacf95679fdc07d31d098481096355e39f845df",
+        "receiptDigest": "bb898faf3fc3a55020578e359c5766273d8f114046ec928a6ce5205b756eee7a",
+        "recipeDigest": "b26d27901b3f2a39e639c5860f931feb127ecc4810760ae675f25717ef16a8a4",
+        "outputsDigest": "111f8f1745b9b39bee73bf342ffc0ea383e72c2bbc6e71bbaccfc481592db575"
+      },
+      "evidence": {
+        "version": 1,
+        "executionId": "product-zig-d8a03d6c-70bf-4848-a4f6-e7bdf2b1ff1a",
+        "generation": {
+          "version": 1,
+          "executionId": "product-zig-d8a03d6c-70bf-4848-a4f6-e7bdf2b1ff1a",
+          "action": "zevm/integration-test",
+          "model": "codex-session",
+          "promptSha256": "839dfddbef9a18a27eb53eb95682ff147f21e4de5eb015e6f19d3eaae8a39136",
+          "taskSha256": "1498dc98c30e4d986cd038b4bbca10d24cf2e4bdc893f29133f45d233e4c6acc",
+          "systemSha256": "6f20ae7bda4c4237b01dbc71a4707e14bfbf781b3325b6b8c2f674a324238d60",
+          "inputs": [
+            {
+              "path": "docs/integration.md",
+              "sha256": "6c1ed05c4fda65c1e698ade7c64818778d4c1bd0d3fbbee839dd744999b8742d"
+            },
+            {
+              "path": "src/contracts.zig",
+              "sha256": "d1ed70a3434cba542f83d9f49f49c66a7bc5a6e18933058b369b8083ed548627"
+            }
+          ],
+          "outputs": [
+            {
+              "path": "tests/integration.test.mjs",
+              "sha256": "aae094f4d3e3825797548d938f7045426c934d21d46c0fafab1d3bbed428ab41"
+            }
+          ],
+          "origin": {
+            "executionId": "product-zig-d8a03d6c-70bf-4848-a4f6-e7bdf2b1ff1a",
+            "reused": false,
+            "priorReceiptDigest": null
+          },
+          "recipeDigest": "b26d27901b3f2a39e639c5860f931feb127ecc4810760ae675f25717ef16a8a4",
+          "outputsDigest": "111f8f1745b9b39bee73bf342ffc0ea383e72c2bbc6e71bbaccfc481592db575",
+          "receiptDigest": "bb898faf3fc3a55020578e359c5766273d8f114046ec928a6ce5205b756eee7a"
+        },
+        "repairs": [],
+        "checks": [],
+        "effectiveOutputs": [
+          {
+            "path": "tests/integration.test.mjs",
+            "sha256": "aae094f4d3e3825797548d938f7045426c934d21d46c0fafab1d3bbed428ab41"
+          }
+        ],
+        "effectiveOutputsDigest": "111f8f1745b9b39bee73bf342ffc0ea383e72c2bbc6e71bbaccfc481592db575",
+        "status": "unverified",
+        "evidenceDigest": "b823649dd0d439d916bc5b1d1cacf95679fdc07d31d098481096355e39f845df"
+      },
+      "entryDigest": "87638f4836dd97ad83763050344797aff5a807c33d8ee73f40276cc036ffd6f6"
+    },
+    "key1_5dd0ff5f62b2677bb9952ce0a5025d7e5ae45f1fa665388d5f7c0e05bea91003": {
+      "stepKey": "key1_5dd0ff5f62b2677bb9952ce0a5025d7e5ae45f1fa665388d5f7c0e05bea91003",
+      "stepId": "chain-test",
+      "action": "zevm/chain-test",
+      "language": "zig",
+      "provider": "interactive",
+      "model": "codex-session",
+      "tools": [],
+      "recordedRunId": "flows.companion/generation/6895f16efb89defd1753504c52d4b557d5c6c4de451b908e4e38fda096ffb531",
+      "recordedEventSeq": 9,
+      "createdAtMs": 1797489766835,
+      "outputs": [
+        {
+          "path": "tests/chain.test.mjs",
+          "sha256": "cdb4a27fd8f4946ff05f4cb398758553cfd44bfbaf172ab09bc65cfec8ac840a"
+        }
+      ],
+      "meta": {
+        "stepKey": "key1_5dd0ff5f62b2677bb9952ce0a5025d7e5ae45f1fa665388d5f7c0e05bea91003",
+        "stepId": "chain-test",
+        "action": "zevm/chain-test",
+        "language": "zig",
+        "provider": "interactive",
+        "model": "codex-session",
+        "tools": [],
+        "promptSha256": "3b2cb71ad8be94727d92bfe82687a211750c746f19900e341e2a669b4935fb4a",
+        "systemSha256": "6f20ae7bda4c4237b01dbc71a4707e14bfbf781b3325b6b8c2f674a324238d60",
+        "taskSha256": "a316b41e299964682d6a9dd7a05b2e0ca706d46fcb0b2c11709a03151eab2650",
+        "inputs": [
+          {
+            "path": "docs/chain.md",
+            "sha256": "3fbe8205eb6d0706b095009cce741cc4554be3c3ab595a91cb6a2cce671c1b2d"
+          },
+          {
+            "path": "src/contracts.zig",
+            "sha256": "d1ed70a3434cba542f83d9f49f49c66a7bc5a6e18933058b369b8083ed548627"
+          }
+        ],
+        "evidenceDigest": "ec3e5b93c8cffbbffa87e0a8c8b1ea91550fb687a0c40d38d35efc7bd694c780",
+        "receiptDigest": "67b2d9b2f2a0e573145df534482827a9eeb2819aad61c190f9443c268d84fb2c",
+        "recipeDigest": "9ed8f6830e0dccec394ec14529ffbed7b7c40293cc7f5df5110a709be3eaafdd",
+        "outputsDigest": "aa597df5e0e34db885080b92f48e50938a51ab2ecfb259f99e05e6b5ffb68f7a"
+      },
+      "evidence": {
+        "version": 1,
+        "executionId": "product-zig-d8a03d6c-70bf-4848-a4f6-e7bdf2b1ff1a",
+        "generation": {
+          "version": 1,
+          "executionId": "product-zig-d8a03d6c-70bf-4848-a4f6-e7bdf2b1ff1a",
+          "action": "zevm/chain-test",
+          "model": "codex-session",
+          "promptSha256": "3b2cb71ad8be94727d92bfe82687a211750c746f19900e341e2a669b4935fb4a",
+          "taskSha256": "a316b41e299964682d6a9dd7a05b2e0ca706d46fcb0b2c11709a03151eab2650",
+          "systemSha256": "6f20ae7bda4c4237b01dbc71a4707e14bfbf781b3325b6b8c2f674a324238d60",
+          "inputs": [
+            {
+              "path": "docs/chain.md",
+              "sha256": "3fbe8205eb6d0706b095009cce741cc4554be3c3ab595a91cb6a2cce671c1b2d"
+            },
+            {
+              "path": "src/contracts.zig",
+              "sha256": "d1ed70a3434cba542f83d9f49f49c66a7bc5a6e18933058b369b8083ed548627"
+            }
+          ],
+          "outputs": [
+            {
+              "path": "tests/chain.test.mjs",
+              "sha256": "cdb4a27fd8f4946ff05f4cb398758553cfd44bfbaf172ab09bc65cfec8ac840a"
+            }
+          ],
+          "origin": {
+            "executionId": "product-zig-d8a03d6c-70bf-4848-a4f6-e7bdf2b1ff1a",
+            "reused": false,
+            "priorReceiptDigest": null
+          },
+          "recipeDigest": "9ed8f6830e0dccec394ec14529ffbed7b7c40293cc7f5df5110a709be3eaafdd",
+          "outputsDigest": "aa597df5e0e34db885080b92f48e50938a51ab2ecfb259f99e05e6b5ffb68f7a",
+          "receiptDigest": "67b2d9b2f2a0e573145df534482827a9eeb2819aad61c190f9443c268d84fb2c"
+        },
+        "repairs": [],
+        "checks": [],
+        "effectiveOutputs": [
+          {
+            "path": "tests/chain.test.mjs",
+            "sha256": "cdb4a27fd8f4946ff05f4cb398758553cfd44bfbaf172ab09bc65cfec8ac840a"
+          }
+        ],
+        "effectiveOutputsDigest": "aa597df5e0e34db885080b92f48e50938a51ab2ecfb259f99e05e6b5ffb68f7a",
+        "status": "unverified",
+        "evidenceDigest": "ec3e5b93c8cffbbffa87e0a8c8b1ea91550fb687a0c40d38d35efc7bd694c780"
+      },
+      "entryDigest": "ffb99a3788ed5079c65d6e2e85c7e28f75aa3d27d160e57405aaadae5550a384"
+    },
+    "key1_762706ae8cd281ed1a32e20f8e01bce3d4739ff90696e1f55049c4466ad6b4cc": {
+      "stepKey": "key1_762706ae8cd281ed1a32e20f8e01bce3d4739ff90696e1f55049c4466ad6b4cc",
+      "stepId": "state",
+      "action": "zevm/state",
+      "language": "zig",
+      "provider": "interactive",
+      "model": "codex-session",
+      "tools": [],
+      "recordedRunId": "flows.companion/generation/6895f16efb89defd1753504c52d4b557d5c6c4de451b908e4e38fda096ffb531",
+      "recordedEventSeq": 12,
+      "createdAtMs": 1797489766886,
+      "outputs": [
+        {
+          "path": "src/state.zig",
+          "sha256": "8587f7e9e0d4bb6b2cf87adb7160152fc47a361f73ffb25701eefdc512343c91"
+        }
+      ],
+      "meta": {
+        "stepKey": "key1_762706ae8cd281ed1a32e20f8e01bce3d4739ff90696e1f55049c4466ad6b4cc",
+        "stepId": "state",
+        "action": "zevm/state",
+        "language": "zig",
+        "provider": "interactive",
+        "model": "codex-session",
+        "tools": [],
+        "promptSha256": "40a5fe110a74e1d9108689752ee6f8587e915912825c84ad68528828da220f08",
+        "systemSha256": "6f20ae7bda4c4237b01dbc71a4707e14bfbf781b3325b6b8c2f674a324238d60",
+        "taskSha256": "8a900cb68390ae39d3445118bfaa29ed07159c55a9578202718b12f27ab8f81f",
+        "inputs": [
+          {
+            "path": "docs/state.md",
+            "sha256": "be07bb6832ef0a21c73b9277a23692b29fb2b4d8b2f632066d20b921c8a6507b"
+          },
+          {
+            "path": "src/contracts.zig",
+            "sha256": "d1ed70a3434cba542f83d9f49f49c66a7bc5a6e18933058b369b8083ed548627"
+          },
+          {
+            "path": "tests/state.test.mjs",
+            "sha256": "8f56a7a14d50ae718992ca23b60f7ea691eb571eb994eb668f825f7825103b85"
+          }
+        ],
+        "evidenceDigest": "7a9f5d86fe70d8a85488682d5ec52e63664102a190a908ce801c654e09f1f18c",
+        "receiptDigest": "d3857a575bcf37c8a6921984cb48c00e42a749061d11227d41388a1d78454de3",
+        "recipeDigest": "9806daab298dff6ea3fc6ebaa6f82d15aa12be46ab93d8256f74536cee85cf10",
+        "outputsDigest": "980ceb9e5322ed235cb2f4f8b9d6c184db8aa4d4da03c97a50123bfb26a648fe"
+      },
+      "evidence": {
+        "version": 1,
+        "executionId": "product-zig-d8a03d6c-70bf-4848-a4f6-e7bdf2b1ff1a",
+        "generation": {
+          "version": 1,
+          "executionId": "product-zig-d8a03d6c-70bf-4848-a4f6-e7bdf2b1ff1a",
+          "action": "zevm/state",
+          "model": "codex-session",
+          "promptSha256": "40a5fe110a74e1d9108689752ee6f8587e915912825c84ad68528828da220f08",
+          "taskSha256": "8a900cb68390ae39d3445118bfaa29ed07159c55a9578202718b12f27ab8f81f",
+          "systemSha256": "6f20ae7bda4c4237b01dbc71a4707e14bfbf781b3325b6b8c2f674a324238d60",
+          "inputs": [
+            {
+              "path": "docs/state.md",
+              "sha256": "be07bb6832ef0a21c73b9277a23692b29fb2b4d8b2f632066d20b921c8a6507b"
+            },
+            {
+              "path": "src/contracts.zig",
+              "sha256": "d1ed70a3434cba542f83d9f49f49c66a7bc5a6e18933058b369b8083ed548627"
+            },
+            {
+              "path": "tests/state.test.mjs",
+              "sha256": "8f56a7a14d50ae718992ca23b60f7ea691eb571eb994eb668f825f7825103b85"
+            }
+          ],
+          "outputs": [
+            {
+              "path": "src/state.zig",
+              "sha256": "8587f7e9e0d4bb6b2cf87adb7160152fc47a361f73ffb25701eefdc512343c91"
+            }
+          ],
+          "origin": {
+            "executionId": "product-zig-d8a03d6c-70bf-4848-a4f6-e7bdf2b1ff1a",
+            "reused": false,
+            "priorReceiptDigest": null
+          },
+          "recipeDigest": "9806daab298dff6ea3fc6ebaa6f82d15aa12be46ab93d8256f74536cee85cf10",
+          "outputsDigest": "980ceb9e5322ed235cb2f4f8b9d6c184db8aa4d4da03c97a50123bfb26a648fe",
+          "receiptDigest": "d3857a575bcf37c8a6921984cb48c00e42a749061d11227d41388a1d78454de3"
+        },
+        "repairs": [],
+        "checks": [],
+        "effectiveOutputs": [
+          {
+            "path": "src/state.zig",
+            "sha256": "8587f7e9e0d4bb6b2cf87adb7160152fc47a361f73ffb25701eefdc512343c91"
+          }
+        ],
+        "effectiveOutputsDigest": "980ceb9e5322ed235cb2f4f8b9d6c184db8aa4d4da03c97a50123bfb26a648fe",
+        "status": "unverified",
+        "evidenceDigest": "7a9f5d86fe70d8a85488682d5ec52e63664102a190a908ce801c654e09f1f18c"
+      },
+      "entryDigest": "14da9db343bbffe16c2a14585c85091b67015c6439d2f67714158ebfbfc0f738"
+    },
+    "key1_77c4c4a23523c17e1003fbafe097d081ca5e422922ac29afcfa5012e13209b51": {
+      "stepKey": "key1_77c4c4a23523c17e1003fbafe097d081ca5e422922ac29afcfa5012e13209b51",
+      "stepId": "rules",
+      "action": "zevm/rules",
+      "language": "language-independent",
+      "provider": "local",
+      "model": "markdown-v1",
+      "tools": [],
+      "recordedRunId": "flows.companion/generation/6895f16efb89defd1753504c52d4b557d5c6c4de451b908e4e38fda096ffb531",
+      "recordedEventSeq": 5,
+      "createdAtMs": 1797489766782,
+      "outputs": [
+        {
+          "path": "settings.json",
+          "sha256": "d77ec549e25a67dee176c7741e69ab140b95c402b65eff2546518cb64f1bf482"
+        }
+      ],
+      "meta": {
+        "stepKey": "key1_77c4c4a23523c17e1003fbafe097d081ca5e422922ac29afcfa5012e13209b51",
+        "stepId": "rules",
+        "action": "zevm/rules",
+        "language": "language-independent",
+        "provider": "local",
+        "model": "markdown-v1",
+        "tools": [],
+        "promptSha256": "f114de930174ceb01272498d4c82f80a1c3b7a8f2eaf689696ff019003956c36",
+        "systemSha256": "6f20ae7bda4c4237b01dbc71a4707e14bfbf781b3325b6b8c2f674a324238d60",
+        "taskSha256": "95cc48b81d1c7271a348f923dd4638caa03700cb1949ddb7b71b1011a36c0754",
+        "inputs": [],
+        "evidenceDigest": "ce637d306a7c736fc19771cf8bb98b3c654e6e5107e3700f0c1f56ebf50830f3",
+        "receiptDigest": "269097e2b5c2406a86eb3994cbb94fac435e285b333a88aa1ee35a88bcd50072",
+        "recipeDigest": "a0b05ebb96b3531d5830f6a8075c05432258b642bea164caafd7ae71b09043e2",
+        "outputsDigest": "40181f0f9991cedb082b4f225cf4b56dad33c520a17a963a794730101249b068"
+      },
+      "evidence": {
+        "version": 1,
+        "executionId": "product-zig-d8a03d6c-70bf-4848-a4f6-e7bdf2b1ff1a",
+        "generation": {
+          "version": 1,
+          "executionId": "product-zig-d8a03d6c-70bf-4848-a4f6-e7bdf2b1ff1a",
+          "action": "zevm/rules",
+          "model": "markdown-v1",
+          "promptSha256": "f114de930174ceb01272498d4c82f80a1c3b7a8f2eaf689696ff019003956c36",
+          "taskSha256": "95cc48b81d1c7271a348f923dd4638caa03700cb1949ddb7b71b1011a36c0754",
+          "systemSha256": "6f20ae7bda4c4237b01dbc71a4707e14bfbf781b3325b6b8c2f674a324238d60",
+          "inputs": [],
+          "outputs": [
+            {
+              "path": "settings.json",
+              "sha256": "d77ec549e25a67dee176c7741e69ab140b95c402b65eff2546518cb64f1bf482"
+            }
+          ],
+          "origin": {
+            "executionId": "product-zig-d8a03d6c-70bf-4848-a4f6-e7bdf2b1ff1a",
+            "reused": false,
+            "priorReceiptDigest": null
+          },
+          "recipeDigest": "a0b05ebb96b3531d5830f6a8075c05432258b642bea164caafd7ae71b09043e2",
+          "outputsDigest": "40181f0f9991cedb082b4f225cf4b56dad33c520a17a963a794730101249b068",
+          "receiptDigest": "269097e2b5c2406a86eb3994cbb94fac435e285b333a88aa1ee35a88bcd50072"
+        },
+        "repairs": [],
+        "checks": [],
+        "effectiveOutputs": [
+          {
+            "path": "settings.json",
+            "sha256": "d77ec549e25a67dee176c7741e69ab140b95c402b65eff2546518cb64f1bf482"
+          }
+        ],
+        "effectiveOutputsDigest": "40181f0f9991cedb082b4f225cf4b56dad33c520a17a963a794730101249b068",
+        "status": "unverified",
+        "evidenceDigest": "ce637d306a7c736fc19771cf8bb98b3c654e6e5107e3700f0c1f56ebf50830f3"
+      },
+      "entryDigest": "a875d7c480bfa17f280c2767225a3292121fcd71d425b9879b1b7487da187381"
+    },
+    "key1_8966d155eb67dcec6840236e2e2bdd98229689786a5b25955d2ab09421dee30a": {
+      "stepKey": "key1_8966d155eb67dcec6840236e2e2bdd98229689786a5b25955d2ab09421dee30a",
+      "stepId": "contracts-test",
+      "action": "zevm/contracts-test",
+      "language": "zig",
+      "provider": "interactive",
+      "model": "codex-session",
+      "tools": [],
+      "recordedRunId": "flows.companion/generation/9d44be805f88f7775def4aaeb659c7bcbb583f13df435dd40a7e28f63fec9929",
+      "recordedEventSeq": 1,
+      "createdAtMs": 1797490321804,
+      "outputs": [
+        {
+          "path": "tests/contracts.test.mjs",
+          "sha256": "a3d7b1d23a9277d336b96d434a3ea4b8e3a6f059d1d403265d1d02d512342c55"
+        }
+      ],
+      "meta": {
+        "stepKey": "key1_8966d155eb67dcec6840236e2e2bdd98229689786a5b25955d2ab09421dee30a",
+        "stepId": "contracts-test",
+        "action": "zevm/contracts-test",
+        "language": "zig",
+        "provider": "interactive",
+        "model": "codex-session",
+        "tools": [],
+        "promptSha256": "9a550a3b04979af07b1b1e24efa49bb577e08daeb939f3c3d6b27ce98d976735",
+        "systemSha256": "6f20ae7bda4c4237b01dbc71a4707e14bfbf781b3325b6b8c2f674a324238d60",
+        "taskSha256": "af8a6ab28db4bb0776c6bd9b36c542b5e70170412ab2b5bb11a2d67f879f6a54",
+        "inputs": [
+          {
+            "path": "docs/contracts.md",
+            "sha256": "0d5c320a5f2ef82baca401336d7a86da1e4540f2812d47eb0a58685bba450bce"
+          }
+        ],
+        "evidenceDigest": "edbeec12b72aa5e81de0a0ae941d28b74108a1eec06c77b6219cd21d0a88dd08",
+        "receiptDigest": "2af237ab900b8a18f5125c0e33d5fbce9f6a8b873e9672ec6702066597b2d4db",
+        "recipeDigest": "79c26fc3a0e07dd5eafdd1338dbf1da7f6080cdfc1e8caf779941f35774996bc",
+        "outputsDigest": "2efe0dc3973a67bfb628e5c6484b2022189be10e88331125dc8b620f5cfcb487"
+      },
+      "evidence": {
+        "version": 1,
+        "executionId": "product-zig-f21adc11-f603-4c7d-b980-8dc1850a907b",
+        "generation": {
+          "version": 1,
+          "executionId": "product-zig-f21adc11-f603-4c7d-b980-8dc1850a907b",
+          "action": "zevm/contracts-test",
+          "model": "codex-session",
+          "promptSha256": "9a550a3b04979af07b1b1e24efa49bb577e08daeb939f3c3d6b27ce98d976735",
+          "taskSha256": "af8a6ab28db4bb0776c6bd9b36c542b5e70170412ab2b5bb11a2d67f879f6a54",
+          "systemSha256": "6f20ae7bda4c4237b01dbc71a4707e14bfbf781b3325b6b8c2f674a324238d60",
+          "inputs": [
+            {
+              "path": "docs/contracts.md",
+              "sha256": "0d5c320a5f2ef82baca401336d7a86da1e4540f2812d47eb0a58685bba450bce"
+            }
+          ],
+          "outputs": [
+            {
+              "path": "tests/contracts.test.mjs",
+              "sha256": "a3d7b1d23a9277d336b96d434a3ea4b8e3a6f059d1d403265d1d02d512342c55"
+            }
+          ],
+          "origin": {
+            "executionId": "product-zig-f21adc11-f603-4c7d-b980-8dc1850a907b",
+            "reused": false,
+            "priorReceiptDigest": null
+          },
+          "recipeDigest": "79c26fc3a0e07dd5eafdd1338dbf1da7f6080cdfc1e8caf779941f35774996bc",
+          "outputsDigest": "2efe0dc3973a67bfb628e5c6484b2022189be10e88331125dc8b620f5cfcb487",
+          "receiptDigest": "2af237ab900b8a18f5125c0e33d5fbce9f6a8b873e9672ec6702066597b2d4db"
+        },
+        "repairs": [],
+        "checks": [],
+        "effectiveOutputs": [
+          {
+            "path": "tests/contracts.test.mjs",
+            "sha256": "a3d7b1d23a9277d336b96d434a3ea4b8e3a6f059d1d403265d1d02d512342c55"
+          }
+        ],
+        "effectiveOutputsDigest": "2efe0dc3973a67bfb628e5c6484b2022189be10e88331125dc8b620f5cfcb487",
+        "status": "unverified",
+        "evidenceDigest": "edbeec12b72aa5e81de0a0ae941d28b74108a1eec06c77b6219cd21d0a88dd08"
+      },
+      "entryDigest": "836fd226a9eff1f427cec15c0037f6ce32444e347921fee0c52e014d7e679d37"
+    },
+    "key1_8da39f96779194e24df8b6a42147d6cef6abcb54457e2c3d46b3087079ca005e": {
+      "stepKey": "key1_8da39f96779194e24df8b6a42147d6cef6abcb54457e2c3d46b3087079ca005e",
+      "stepId": "chain",
+      "action": "zevm/chain",
+      "language": "zig",
+      "provider": "interactive",
+      "model": "codex-session",
+      "tools": [],
+      "recordedRunId": "flows.companion/generation/6895f16efb89defd1753504c52d4b557d5c6c4de451b908e4e38fda096ffb531",
+      "recordedEventSeq": 10,
+      "createdAtMs": 1797489766886,
+      "outputs": [
+        {
+          "path": "src/chain.zig",
+          "sha256": "dbbecda11766ecececc19f48731df30f6df2786cc770ed00054307f591b604e2"
+        }
+      ],
+      "meta": {
+        "stepKey": "key1_8da39f96779194e24df8b6a42147d6cef6abcb54457e2c3d46b3087079ca005e",
+        "stepId": "chain",
+        "action": "zevm/chain",
+        "language": "zig",
+        "provider": "interactive",
+        "model": "codex-session",
+        "tools": [],
+        "promptSha256": "c0e8dd9478ebcfe99b101b19f3deff2228bfafda7b46ffee74fd285bc438ecfe",
+        "systemSha256": "6f20ae7bda4c4237b01dbc71a4707e14bfbf781b3325b6b8c2f674a324238d60",
+        "taskSha256": "86187269c8b8085ee8b4716aa296c656c5006286651a95bfb33ccc90d3a9208d",
+        "inputs": [
+          {
+            "path": "docs/chain.md",
+            "sha256": "3fbe8205eb6d0706b095009cce741cc4554be3c3ab595a91cb6a2cce671c1b2d"
+          },
+          {
+            "path": "src/contracts.zig",
+            "sha256": "d1ed70a3434cba542f83d9f49f49c66a7bc5a6e18933058b369b8083ed548627"
+          },
+          {
+            "path": "tests/chain.test.mjs",
+            "sha256": "cdb4a27fd8f4946ff05f4cb398758553cfd44bfbaf172ab09bc65cfec8ac840a"
+          }
+        ],
+        "evidenceDigest": "ecc243954c110e21c837c8512f605e120dc7ba78b8cf7529e365c281c5c3291a",
+        "receiptDigest": "23fed2a3cdee3553bf6269065112652e75bb3c4ffbe76769a3c8f98c7106c28a",
+        "recipeDigest": "736198129197647d36a31d8f89c502814865f3470189c96481ce751412e3be39",
+        "outputsDigest": "15f1aca56cb8d2ab354a8e6f52ca1563b076fbf7524c322225b4c148f5802954"
+      },
+      "evidence": {
+        "version": 1,
+        "executionId": "product-zig-d8a03d6c-70bf-4848-a4f6-e7bdf2b1ff1a",
+        "generation": {
+          "version": 1,
+          "executionId": "product-zig-d8a03d6c-70bf-4848-a4f6-e7bdf2b1ff1a",
+          "action": "zevm/chain",
+          "model": "codex-session",
+          "promptSha256": "c0e8dd9478ebcfe99b101b19f3deff2228bfafda7b46ffee74fd285bc438ecfe",
+          "taskSha256": "86187269c8b8085ee8b4716aa296c656c5006286651a95bfb33ccc90d3a9208d",
+          "systemSha256": "6f20ae7bda4c4237b01dbc71a4707e14bfbf781b3325b6b8c2f674a324238d60",
+          "inputs": [
+            {
+              "path": "docs/chain.md",
+              "sha256": "3fbe8205eb6d0706b095009cce741cc4554be3c3ab595a91cb6a2cce671c1b2d"
+            },
+            {
+              "path": "src/contracts.zig",
+              "sha256": "d1ed70a3434cba542f83d9f49f49c66a7bc5a6e18933058b369b8083ed548627"
+            },
+            {
+              "path": "tests/chain.test.mjs",
+              "sha256": "cdb4a27fd8f4946ff05f4cb398758553cfd44bfbaf172ab09bc65cfec8ac840a"
+            }
+          ],
+          "outputs": [
+            {
+              "path": "src/chain.zig",
+              "sha256": "dbbecda11766ecececc19f48731df30f6df2786cc770ed00054307f591b604e2"
+            }
+          ],
+          "origin": {
+            "executionId": "product-zig-d8a03d6c-70bf-4848-a4f6-e7bdf2b1ff1a",
+            "reused": false,
+            "priorReceiptDigest": null
+          },
+          "recipeDigest": "736198129197647d36a31d8f89c502814865f3470189c96481ce751412e3be39",
+          "outputsDigest": "15f1aca56cb8d2ab354a8e6f52ca1563b076fbf7524c322225b4c148f5802954",
+          "receiptDigest": "23fed2a3cdee3553bf6269065112652e75bb3c4ffbe76769a3c8f98c7106c28a"
+        },
+        "repairs": [],
+        "checks": [],
+        "effectiveOutputs": [
+          {
+            "path": "src/chain.zig",
+            "sha256": "dbbecda11766ecececc19f48731df30f6df2786cc770ed00054307f591b604e2"
+          }
+        ],
+        "effectiveOutputsDigest": "15f1aca56cb8d2ab354a8e6f52ca1563b076fbf7524c322225b4c148f5802954",
+        "status": "unverified",
+        "evidenceDigest": "ecc243954c110e21c837c8512f605e120dc7ba78b8cf7529e365c281c5c3291a"
+      },
+      "entryDigest": "61cb9ec5543e73bd5b6aec4b7cdcf552596d8343b8a7189cda90efd650724751"
+    },
+    "key1_94ff706ad96c93707f8cc79c423411aa4330b2f2bcd5eed283bfeafacf93bca8": {
+      "stepKey": "key1_94ff706ad96c93707f8cc79c423411aa4330b2f2bcd5eed283bfeafacf93bca8",
+      "stepId": "state-doc",
+      "action": "zevm/state-doc",
+      "language": "language-independent",
+      "provider": "local",
+      "model": "markdown-v1",
+      "tools": [],
+      "recordedRunId": "flows.companion/generation/6895f16efb89defd1753504c52d4b557d5c6c4de451b908e4e38fda096ffb531",
+      "recordedEventSeq": 4,
+      "createdAtMs": 1797489766781,
+      "outputs": [
+        {
+          "path": "docs/state.md",
+          "sha256": "be07bb6832ef0a21c73b9277a23692b29fb2b4d8b2f632066d20b921c8a6507b"
+        }
+      ],
+      "meta": {
+        "stepKey": "key1_94ff706ad96c93707f8cc79c423411aa4330b2f2bcd5eed283bfeafacf93bca8",
+        "stepId": "state-doc",
+        "action": "zevm/state-doc",
+        "language": "language-independent",
+        "provider": "local",
+        "model": "markdown-v1",
+        "tools": [],
+        "promptSha256": "75725a8c66dabee9759bfba01fccd5a45ca07c0b2939c8e5a280b29701fc3cc3",
+        "systemSha256": "6f20ae7bda4c4237b01dbc71a4707e14bfbf781b3325b6b8c2f674a324238d60",
+        "taskSha256": "ddfe48cae2c0df5617316f25a94b03e10dfa97ba797f9a91c9058ceda256cd87",
+        "inputs": [
+          {
+            "path": "docs/contracts.md",
+            "sha256": "055627878d63bebf742deca140d2628635d45747127b04a3bdde741d1849dd12"
+          }
+        ],
+        "evidenceDigest": "825f9f942f8a9d8ed30339737b395630f6095a869609707e098e525581832186",
+        "receiptDigest": "d4b4135a969ac449565e0288349fcdd623a3c6002de1934d9f1b3831d5c1ec26",
+        "recipeDigest": "7028e6970ae00079f7e99545cf7cc54a5f9478c81904da9c3bf08e003901a32b",
+        "outputsDigest": "d789ddb7404e961979962d73b138c4ebcddb8bbf978af87af3e2392105cddb8c"
+      },
+      "evidence": {
+        "version": 1,
+        "executionId": "product-zig-d8a03d6c-70bf-4848-a4f6-e7bdf2b1ff1a",
+        "generation": {
+          "version": 1,
+          "executionId": "product-zig-d8a03d6c-70bf-4848-a4f6-e7bdf2b1ff1a",
+          "action": "zevm/state-doc",
+          "model": "markdown-v1",
+          "promptSha256": "75725a8c66dabee9759bfba01fccd5a45ca07c0b2939c8e5a280b29701fc3cc3",
+          "taskSha256": "ddfe48cae2c0df5617316f25a94b03e10dfa97ba797f9a91c9058ceda256cd87",
+          "systemSha256": "6f20ae7bda4c4237b01dbc71a4707e14bfbf781b3325b6b8c2f674a324238d60",
+          "inputs": [
+            {
+              "path": "docs/contracts.md",
+              "sha256": "055627878d63bebf742deca140d2628635d45747127b04a3bdde741d1849dd12"
+            }
+          ],
+          "outputs": [
+            {
+              "path": "docs/state.md",
+              "sha256": "be07bb6832ef0a21c73b9277a23692b29fb2b4d8b2f632066d20b921c8a6507b"
+            }
+          ],
+          "origin": {
+            "executionId": "product-zig-d8a03d6c-70bf-4848-a4f6-e7bdf2b1ff1a",
+            "reused": false,
+            "priorReceiptDigest": null
+          },
+          "recipeDigest": "7028e6970ae00079f7e99545cf7cc54a5f9478c81904da9c3bf08e003901a32b",
+          "outputsDigest": "d789ddb7404e961979962d73b138c4ebcddb8bbf978af87af3e2392105cddb8c",
+          "receiptDigest": "d4b4135a969ac449565e0288349fcdd623a3c6002de1934d9f1b3831d5c1ec26"
+        },
+        "repairs": [],
+        "checks": [],
+        "effectiveOutputs": [
+          {
+            "path": "docs/state.md",
+            "sha256": "be07bb6832ef0a21c73b9277a23692b29fb2b4d8b2f632066d20b921c8a6507b"
+          }
+        ],
+        "effectiveOutputsDigest": "d789ddb7404e961979962d73b138c4ebcddb8bbf978af87af3e2392105cddb8c",
+        "status": "unverified",
+        "evidenceDigest": "825f9f942f8a9d8ed30339737b395630f6095a869609707e098e525581832186"
+      },
+      "entryDigest": "72f6374b44d0d57bfcfc46dce828c7e5281d4e285e0939530e30835b972f51e2"
+    },
+    "key1_953488d2471db9b77b3f4f3fbff9cf2e1070368b206aafd1d35587775fe4fa04": {
+      "stepKey": "key1_953488d2471db9b77b3f4f3fbff9cf2e1070368b206aafd1d35587775fe4fa04",
+      "stepId": "rules",
+      "action": "zevm/rules",
+      "language": "language-independent",
+      "provider": "local",
+      "model": "markdown-v1",
+      "tools": [],
+      "recordedRunId": "flows.companion/generation/9d44be805f88f7775def4aaeb659c7bcbb583f13df435dd40a7e28f63fec9929",
+      "recordedEventSeq": 3,
+      "createdAtMs": 1797490321842,
+      "outputs": [
+        {
+          "path": "settings.json",
+          "sha256": "d77ec549e25a67dee176c7741e69ab140b95c402b65eff2546518cb64f1bf482"
+        }
+      ],
+      "meta": {
+        "stepKey": "key1_953488d2471db9b77b3f4f3fbff9cf2e1070368b206aafd1d35587775fe4fa04",
+        "stepId": "rules",
+        "action": "zevm/rules",
+        "language": "language-independent",
+        "provider": "local",
+        "model": "markdown-v1",
+        "tools": [],
+        "promptSha256": "f114de930174ceb01272498d4c82f80a1c3b7a8f2eaf689696ff019003956c36",
+        "systemSha256": "6f20ae7bda4c4237b01dbc71a4707e14bfbf781b3325b6b8c2f674a324238d60",
+        "taskSha256": "95cc48b81d1c7271a348f923dd4638caa03700cb1949ddb7b71b1011a36c0754",
+        "inputs": [],
+        "evidenceDigest": "1135047245d22e74c83df53c49c7a0f9a35e174a33d4e41f3e6ebe61b79c1b47",
+        "receiptDigest": "3366fdcec0b6eb7a0719c3c9f0b3d4bdbdfcb71d2962b14969a07150af75aca3",
+        "recipeDigest": "a0b05ebb96b3531d5830f6a8075c05432258b642bea164caafd7ae71b09043e2",
+        "outputsDigest": "40181f0f9991cedb082b4f225cf4b56dad33c520a17a963a794730101249b068"
+      },
+      "evidence": {
+        "version": 1,
+        "executionId": "product-zig-f21adc11-f603-4c7d-b980-8dc1850a907b",
+        "generation": {
+          "version": 1,
+          "executionId": "product-zig-f21adc11-f603-4c7d-b980-8dc1850a907b",
+          "action": "zevm/rules",
+          "model": "markdown-v1",
+          "promptSha256": "f114de930174ceb01272498d4c82f80a1c3b7a8f2eaf689696ff019003956c36",
+          "taskSha256": "95cc48b81d1c7271a348f923dd4638caa03700cb1949ddb7b71b1011a36c0754",
+          "systemSha256": "6f20ae7bda4c4237b01dbc71a4707e14bfbf781b3325b6b8c2f674a324238d60",
+          "inputs": [],
+          "outputs": [
+            {
+              "path": "settings.json",
+              "sha256": "d77ec549e25a67dee176c7741e69ab140b95c402b65eff2546518cb64f1bf482"
+            }
+          ],
+          "origin": {
+            "executionId": "product-zig-f21adc11-f603-4c7d-b980-8dc1850a907b",
+            "reused": false,
+            "priorReceiptDigest": null
+          },
+          "recipeDigest": "a0b05ebb96b3531d5830f6a8075c05432258b642bea164caafd7ae71b09043e2",
+          "outputsDigest": "40181f0f9991cedb082b4f225cf4b56dad33c520a17a963a794730101249b068",
+          "receiptDigest": "3366fdcec0b6eb7a0719c3c9f0b3d4bdbdfcb71d2962b14969a07150af75aca3"
+        },
+        "repairs": [],
+        "checks": [],
+        "effectiveOutputs": [
+          {
+            "path": "settings.json",
+            "sha256": "d77ec549e25a67dee176c7741e69ab140b95c402b65eff2546518cb64f1bf482"
+          }
+        ],
+        "effectiveOutputsDigest": "40181f0f9991cedb082b4f225cf4b56dad33c520a17a963a794730101249b068",
+        "status": "unverified",
+        "evidenceDigest": "1135047245d22e74c83df53c49c7a0f9a35e174a33d4e41f3e6ebe61b79c1b47"
+      },
+      "entryDigest": "6def818b2ab81c69b265993740c4073e33043704b7e510d027e7642c5452b456"
+    },
+    "key1_99e7bcaa95d949e3db187b76de1b2e2ba45a32f1d2c9d5386b7ae460da410d16": {
+      "stepKey": "key1_99e7bcaa95d949e3db187b76de1b2e2ba45a32f1d2c9d5386b7ae460da410d16",
+      "stepId": "integration-doc",
+      "action": "zevm/integration-doc",
+      "language": "language-independent",
+      "provider": "local",
+      "model": "markdown-v1",
+      "tools": [],
+      "recordedRunId": "flows.companion/generation/85d030b6facf0a3b14cdcd8bafaee8b2ce8172159af0755450423a0f83698f69",
+      "recordedEventSeq": 10,
+      "createdAtMs": 1797489767410,
+      "outputs": [
+        {
+          "path": "docs/integration.md",
+          "sha256": "1fef2bc5c328a3367ff80b1a27cc3b9e3972a47ee2c6e608588c0872e4b22c69"
+        }
+      ],
+      "meta": {
+        "stepKey": "key1_99e7bcaa95d949e3db187b76de1b2e2ba45a32f1d2c9d5386b7ae460da410d16",
+        "stepId": "integration-doc",
+        "action": "zevm/integration-doc",
+        "language": "language-independent",
+        "provider": "local",
+        "model": "markdown-v1",
+        "tools": [],
+        "promptSha256": "05217992197003ed7ecb43abaf8757c5a11e5e8a7c74613258617f8846dbfadf",
+        "systemSha256": "6f20ae7bda4c4237b01dbc71a4707e14bfbf781b3325b6b8c2f674a324238d60",
+        "taskSha256": "edf36b107328295a8016de0930d104c174c358619bb410035ca694ae1eddde9b",
+        "inputs": [
+          {
+            "path": "docs/contracts.md",
+            "sha256": "055627878d63bebf742deca140d2628635d45747127b04a3bdde741d1849dd12"
+          }
+        ],
+        "evidenceDigest": "ed9f2c207515c9943a9ba9f66954b3e2179b761bd601852935f5e1c88dba22df",
+        "receiptDigest": "7673aa0a152b72e345119b0c92e2a11bbd7f64e2ed84aef7aa7fe98598681c75",
+        "recipeDigest": "f8d181d7da1b08d66098c9316a92fd3347a32f8926a01a51dbd9655ab1fe1959",
+        "outputsDigest": "431c28757d4973b5e03c4af0471a76e9776d67d83d2c5ca85a4d276d6fcec7a9"
+      },
+      "evidence": {
+        "version": 1,
+        "executionId": "product-zig-6f7895db-077d-40ee-944d-23175accaeaa",
+        "generation": {
+          "version": 1,
+          "executionId": "product-zig-6f7895db-077d-40ee-944d-23175accaeaa",
+          "action": "zevm/integration-doc",
+          "model": "markdown-v1",
+          "promptSha256": "05217992197003ed7ecb43abaf8757c5a11e5e8a7c74613258617f8846dbfadf",
+          "taskSha256": "edf36b107328295a8016de0930d104c174c358619bb410035ca694ae1eddde9b",
+          "systemSha256": "6f20ae7bda4c4237b01dbc71a4707e14bfbf781b3325b6b8c2f674a324238d60",
+          "inputs": [
+            {
+              "path": "docs/contracts.md",
+              "sha256": "055627878d63bebf742deca140d2628635d45747127b04a3bdde741d1849dd12"
+            }
+          ],
+          "outputs": [
+            {
+              "path": "docs/integration.md",
+              "sha256": "1fef2bc5c328a3367ff80b1a27cc3b9e3972a47ee2c6e608588c0872e4b22c69"
+            }
+          ],
+          "origin": {
+            "executionId": "product-zig-6f7895db-077d-40ee-944d-23175accaeaa",
+            "reused": false,
+            "priorReceiptDigest": null
+          },
+          "recipeDigest": "f8d181d7da1b08d66098c9316a92fd3347a32f8926a01a51dbd9655ab1fe1959",
+          "outputsDigest": "431c28757d4973b5e03c4af0471a76e9776d67d83d2c5ca85a4d276d6fcec7a9",
+          "receiptDigest": "7673aa0a152b72e345119b0c92e2a11bbd7f64e2ed84aef7aa7fe98598681c75"
+        },
+        "repairs": [],
+        "checks": [],
+        "effectiveOutputs": [
+          {
+            "path": "docs/integration.md",
+            "sha256": "1fef2bc5c328a3367ff80b1a27cc3b9e3972a47ee2c6e608588c0872e4b22c69"
+          }
+        ],
+        "effectiveOutputsDigest": "431c28757d4973b5e03c4af0471a76e9776d67d83d2c5ca85a4d276d6fcec7a9",
+        "status": "unverified",
+        "evidenceDigest": "ed9f2c207515c9943a9ba9f66954b3e2179b761bd601852935f5e1c88dba22df"
+      },
+      "entryDigest": "77ebf8a51b4a65ae15abead4f4562f0444cb0421002e079d00b581d8b8400042"
+    },
+    "key1_c34e2f8ed854e6ee35048c611dfa36daf0f8e7cf011b04ecc567ce376ddb6a3a": {
+      "stepKey": "key1_c34e2f8ed854e6ee35048c611dfa36daf0f8e7cf011b04ecc567ce376ddb6a3a",
+      "stepId": "integration-doc",
+      "action": "zevm/integration-doc",
+      "language": "language-independent",
+      "provider": "local",
+      "model": "markdown-v1",
+      "tools": [],
+      "recordedRunId": "flows.companion/generation/6895f16efb89defd1753504c52d4b557d5c6c4de451b908e4e38fda096ffb531",
+      "recordedEventSeq": 3,
+      "createdAtMs": 1797489766782,
+      "outputs": [
+        {
+          "path": "docs/integration.md",
+          "sha256": "6c1ed05c4fda65c1e698ade7c64818778d4c1bd0d3fbbee839dd744999b8742d"
+        }
+      ],
+      "meta": {
+        "stepKey": "key1_c34e2f8ed854e6ee35048c611dfa36daf0f8e7cf011b04ecc567ce376ddb6a3a",
+        "stepId": "integration-doc",
+        "action": "zevm/integration-doc",
+        "language": "language-independent",
+        "provider": "local",
+        "model": "markdown-v1",
+        "tools": [],
+        "promptSha256": "01b206ee35f39c780ab5fe7350b01b27ddf368e47fddcf9a9957a51456c25c96",
+        "systemSha256": "6f20ae7bda4c4237b01dbc71a4707e14bfbf781b3325b6b8c2f674a324238d60",
+        "taskSha256": "edf36b107328295a8016de0930d104c174c358619bb410035ca694ae1eddde9b",
+        "inputs": [
+          {
+            "path": "docs/contracts.md",
+            "sha256": "055627878d63bebf742deca140d2628635d45747127b04a3bdde741d1849dd12"
+          }
+        ],
+        "evidenceDigest": "cfbf3c3f199010f3665eec888e56cc2fe2690dca1dfff2c93bf5608a6e7adce0",
+        "receiptDigest": "bd7a9292ecd32111d823c4aec82529d20c333a3aa105c4db5b55b2bf76bd3e9d",
+        "recipeDigest": "0dedaab4e5cbccec464ec732f0d223d087b29a06758484f8e470946ff2848f7b",
+        "outputsDigest": "dc2f7dbf0bbce6e5b5d768cc66c9410746c123ded3695e6b1cec178f48834cd4"
+      },
+      "evidence": {
+        "version": 1,
+        "executionId": "product-zig-d8a03d6c-70bf-4848-a4f6-e7bdf2b1ff1a",
+        "generation": {
+          "version": 1,
+          "executionId": "product-zig-d8a03d6c-70bf-4848-a4f6-e7bdf2b1ff1a",
+          "action": "zevm/integration-doc",
+          "model": "markdown-v1",
+          "promptSha256": "01b206ee35f39c780ab5fe7350b01b27ddf368e47fddcf9a9957a51456c25c96",
+          "taskSha256": "edf36b107328295a8016de0930d104c174c358619bb410035ca694ae1eddde9b",
+          "systemSha256": "6f20ae7bda4c4237b01dbc71a4707e14bfbf781b3325b6b8c2f674a324238d60",
+          "inputs": [
+            {
+              "path": "docs/contracts.md",
+              "sha256": "055627878d63bebf742deca140d2628635d45747127b04a3bdde741d1849dd12"
+            }
+          ],
+          "outputs": [
+            {
+              "path": "docs/integration.md",
+              "sha256": "6c1ed05c4fda65c1e698ade7c64818778d4c1bd0d3fbbee839dd744999b8742d"
+            }
+          ],
+          "origin": {
+            "executionId": "product-zig-d8a03d6c-70bf-4848-a4f6-e7bdf2b1ff1a",
+            "reused": false,
+            "priorReceiptDigest": null
+          },
+          "recipeDigest": "0dedaab4e5cbccec464ec732f0d223d087b29a06758484f8e470946ff2848f7b",
+          "outputsDigest": "dc2f7dbf0bbce6e5b5d768cc66c9410746c123ded3695e6b1cec178f48834cd4",
+          "receiptDigest": "bd7a9292ecd32111d823c4aec82529d20c333a3aa105c4db5b55b2bf76bd3e9d"
+        },
+        "repairs": [],
+        "checks": [],
+        "effectiveOutputs": [
+          {
+            "path": "docs/integration.md",
+            "sha256": "6c1ed05c4fda65c1e698ade7c64818778d4c1bd0d3fbbee839dd744999b8742d"
+          }
+        ],
+        "effectiveOutputsDigest": "dc2f7dbf0bbce6e5b5d768cc66c9410746c123ded3695e6b1cec178f48834cd4",
+        "status": "unverified",
+        "evidenceDigest": "cfbf3c3f199010f3665eec888e56cc2fe2690dca1dfff2c93bf5608a6e7adce0"
+      },
+      "entryDigest": "ba2e51b7d977c30a61db10f231442ddc064e4991b16b89eb75e396fd311dbae6"
+    },
+    "key1_e99f4db561601e0d9b171ee503e3c32dde0378848bbb5125991f3804c30b9252": {
+      "stepKey": "key1_e99f4db561601e0d9b171ee503e3c32dde0378848bbb5125991f3804c30b9252",
+      "stepId": "contracts-doc",
+      "action": "zevm/contracts-doc",
+      "language": "language-independent",
+      "provider": "local",
+      "model": "markdown-v1",
+      "tools": [],
+      "recordedRunId": "flows.companion/generation/6895f16efb89defd1753504c52d4b557d5c6c4de451b908e4e38fda096ffb531",
+      "recordedEventSeq": 0,
+      "createdAtMs": 1797489766705,
+      "outputs": [
+        {
+          "path": "docs/contracts.md",
+          "sha256": "055627878d63bebf742deca140d2628635d45747127b04a3bdde741d1849dd12"
+        }
+      ],
+      "meta": {
+        "stepKey": "key1_e99f4db561601e0d9b171ee503e3c32dde0378848bbb5125991f3804c30b9252",
+        "stepId": "contracts-doc",
+        "action": "zevm/contracts-doc",
+        "language": "language-independent",
+        "provider": "local",
+        "model": "markdown-v1",
+        "tools": [],
+        "promptSha256": "b1204ba2577ddc0c39a3cb758a399dbf98d1464f2bae3001d33c528b02eb4dd3",
+        "systemSha256": "6f20ae7bda4c4237b01dbc71a4707e14bfbf781b3325b6b8c2f674a324238d60",
+        "taskSha256": "c8f6b73bd8dc98adc576c24c982a8a4fb568304322cd8ac8f1bab38617235ec8",
+        "inputs": [],
+        "evidenceDigest": "92a769a69c3e1b963f081417d9958dbbd5b616672d06f53b1550987c60103c5a",
+        "receiptDigest": "e8526f19b2ec0655a292e7834a49da1c5f91122d063c712956eb0a4c79610c9c",
+        "recipeDigest": "0e3dfa87544c77038db630bcc56d53aa6a847628db2116780beebfb16ee29cf4",
+        "outputsDigest": "e4ed402195ea5f98e117c0d0ff736e3e5902aff2e7ca45f438199f29842ff49c"
+      },
+      "evidence": {
+        "version": 1,
+        "executionId": "product-zig-d8a03d6c-70bf-4848-a4f6-e7bdf2b1ff1a",
+        "generation": {
+          "version": 1,
+          "executionId": "product-zig-d8a03d6c-70bf-4848-a4f6-e7bdf2b1ff1a",
+          "action": "zevm/contracts-doc",
+          "model": "markdown-v1",
+          "promptSha256": "b1204ba2577ddc0c39a3cb758a399dbf98d1464f2bae3001d33c528b02eb4dd3",
+          "taskSha256": "c8f6b73bd8dc98adc576c24c982a8a4fb568304322cd8ac8f1bab38617235ec8",
+          "systemSha256": "6f20ae7bda4c4237b01dbc71a4707e14bfbf781b3325b6b8c2f674a324238d60",
+          "inputs": [],
+          "outputs": [
+            {
+              "path": "docs/contracts.md",
+              "sha256": "055627878d63bebf742deca140d2628635d45747127b04a3bdde741d1849dd12"
+            }
+          ],
+          "origin": {
+            "executionId": "product-zig-d8a03d6c-70bf-4848-a4f6-e7bdf2b1ff1a",
+            "reused": false,
+            "priorReceiptDigest": null
+          },
+          "recipeDigest": "0e3dfa87544c77038db630bcc56d53aa6a847628db2116780beebfb16ee29cf4",
+          "outputsDigest": "e4ed402195ea5f98e117c0d0ff736e3e5902aff2e7ca45f438199f29842ff49c",
+          "receiptDigest": "e8526f19b2ec0655a292e7834a49da1c5f91122d063c712956eb0a4c79610c9c"
+        },
+        "repairs": [],
+        "checks": [],
+        "effectiveOutputs": [
+          {
+            "path": "docs/contracts.md",
+            "sha256": "055627878d63bebf742deca140d2628635d45747127b04a3bdde741d1849dd12"
+          }
+        ],
+        "effectiveOutputsDigest": "e4ed402195ea5f98e117c0d0ff736e3e5902aff2e7ca45f438199f29842ff49c",
+        "status": "unverified",
+        "evidenceDigest": "92a769a69c3e1b963f081417d9958dbbd5b616672d06f53b1550987c60103c5a"
+      },
+      "entryDigest": "4c7e95dcbf441fe02238083d4c55e24b1bc8455d91a3e54657eda51289152d5e"
+    },
+    "key1_f0e852bfa75589f277b624e641d250a33a4ae4f25c921b18bea6e0893196ac94": {
+      "stepKey": "key1_f0e852bfa75589f277b624e641d250a33a4ae4f25c921b18bea6e0893196ac94",
+      "stepId": "state-test",
+      "action": "zevm/state-test",
+      "language": "zig",
+      "provider": "interactive",
+      "model": "codex-session",
+      "tools": [],
+      "recordedRunId": "flows.companion/generation/6895f16efb89defd1753504c52d4b557d5c6c4de451b908e4e38fda096ffb531",
+      "recordedEventSeq": 8,
+      "createdAtMs": 1797489766828,
+      "outputs": [
+        {
+          "path": "tests/state.test.mjs",
+          "sha256": "8f56a7a14d50ae718992ca23b60f7ea691eb571eb994eb668f825f7825103b85"
+        }
+      ],
+      "meta": {
+        "stepKey": "key1_f0e852bfa75589f277b624e641d250a33a4ae4f25c921b18bea6e0893196ac94",
+        "stepId": "state-test",
+        "action": "zevm/state-test",
+        "language": "zig",
+        "provider": "interactive",
+        "model": "codex-session",
+        "tools": [],
+        "promptSha256": "41549d888cc5aae70b0fafb525d7fae8ae2cabc2043bed99a1e42a3613aa3367",
+        "systemSha256": "6f20ae7bda4c4237b01dbc71a4707e14bfbf781b3325b6b8c2f674a324238d60",
+        "taskSha256": "17fa280e5b0d3c8b91cec52bf51aa1d001e39b8ad94c914ec624952bd1fc72b5",
+        "inputs": [
+          {
+            "path": "docs/state.md",
+            "sha256": "be07bb6832ef0a21c73b9277a23692b29fb2b4d8b2f632066d20b921c8a6507b"
+          },
+          {
+            "path": "src/contracts.zig",
+            "sha256": "d1ed70a3434cba542f83d9f49f49c66a7bc5a6e18933058b369b8083ed548627"
+          }
+        ],
+        "evidenceDigest": "77f44d0308bf55cea3fb8f3413bc242ceaa9573a52e2800eb94b1f8ceccff466",
+        "receiptDigest": "641a57a92de5e8bb7ec1080bc20d2133505f5a50f458d48c544b62947f88c6ff",
+        "recipeDigest": "cf60a0106dc9ea972e111cd62787927894e568c443020970ce8417f7602cfe2e",
+        "outputsDigest": "990ed7d61fd28726ac411eee7f28dd850feadb90ccc17356dcd75dea5a5c24da"
+      },
+      "evidence": {
+        "version": 1,
+        "executionId": "product-zig-d8a03d6c-70bf-4848-a4f6-e7bdf2b1ff1a",
+        "generation": {
+          "version": 1,
+          "executionId": "product-zig-d8a03d6c-70bf-4848-a4f6-e7bdf2b1ff1a",
+          "action": "zevm/state-test",
+          "model": "codex-session",
+          "promptSha256": "41549d888cc5aae70b0fafb525d7fae8ae2cabc2043bed99a1e42a3613aa3367",
+          "taskSha256": "17fa280e5b0d3c8b91cec52bf51aa1d001e39b8ad94c914ec624952bd1fc72b5",
+          "systemSha256": "6f20ae7bda4c4237b01dbc71a4707e14bfbf781b3325b6b8c2f674a324238d60",
+          "inputs": [
+            {
+              "path": "docs/state.md",
+              "sha256": "be07bb6832ef0a21c73b9277a23692b29fb2b4d8b2f632066d20b921c8a6507b"
+            },
+            {
+              "path": "src/contracts.zig",
+              "sha256": "d1ed70a3434cba542f83d9f49f49c66a7bc5a6e18933058b369b8083ed548627"
+            }
+          ],
+          "outputs": [
+            {
+              "path": "tests/state.test.mjs",
+              "sha256": "8f56a7a14d50ae718992ca23b60f7ea691eb571eb994eb668f825f7825103b85"
+            }
+          ],
+          "origin": {
+            "executionId": "product-zig-d8a03d6c-70bf-4848-a4f6-e7bdf2b1ff1a",
+            "reused": false,
+            "priorReceiptDigest": null
+          },
+          "recipeDigest": "cf60a0106dc9ea972e111cd62787927894e568c443020970ce8417f7602cfe2e",
+          "outputsDigest": "990ed7d61fd28726ac411eee7f28dd850feadb90ccc17356dcd75dea5a5c24da",
+          "receiptDigest": "641a57a92de5e8bb7ec1080bc20d2133505f5a50f458d48c544b62947f88c6ff"
+        },
+        "repairs": [],
+        "checks": [],
+        "effectiveOutputs": [
+          {
+            "path": "tests/state.test.mjs",
+            "sha256": "8f56a7a14d50ae718992ca23b60f7ea691eb571eb994eb668f825f7825103b85"
+          }
+        ],
+        "effectiveOutputsDigest": "990ed7d61fd28726ac411eee7f28dd850feadb90ccc17356dcd75dea5a5c24da",
+        "status": "unverified",
+        "evidenceDigest": "77f44d0308bf55cea3fb8f3413bc242ceaa9573a52e2800eb94b1f8ceccff466"
+      },
+      "entryDigest": "2f245636a98fef3328208d140568f5e72b8e103517551c4560a6111bbb27df5c"
+    },
+    "key1_fb52c6d0349e22a57a5d7eab771494b4483813276e2c4d20874f56864cbd1ad4": {
+      "stepKey": "key1_fb52c6d0349e22a57a5d7eab771494b4483813276e2c4d20874f56864cbd1ad4",
+      "stepId": "contracts-test",
+      "action": "zevm/contracts-test",
+      "language": "zig",
+      "provider": "interactive",
+      "model": "codex-session",
+      "tools": [],
+      "recordedRunId": "flows.companion/generation/6895f16efb89defd1753504c52d4b557d5c6c4de451b908e4e38fda096ffb531",
+      "recordedEventSeq": 1,
+      "createdAtMs": 1797489766740,
+      "outputs": [
+        {
+          "path": "tests/contracts.test.mjs",
+          "sha256": "a6218a8383d73e2b8df1e6bef2c546400f0a0e3a20ee334c9a52e4d605cc7cd4"
+        }
+      ],
+      "meta": {
+        "stepKey": "key1_fb52c6d0349e22a57a5d7eab771494b4483813276e2c4d20874f56864cbd1ad4",
+        "stepId": "contracts-test",
+        "action": "zevm/contracts-test",
+        "language": "zig",
+        "provider": "interactive",
+        "model": "codex-session",
+        "tools": [],
+        "promptSha256": "877877f8605f2ba58a2224f1182dfae868a2c44f99a7c29ba82572af3fa1e781",
+        "systemSha256": "6f20ae7bda4c4237b01dbc71a4707e14bfbf781b3325b6b8c2f674a324238d60",
+        "taskSha256": "af8a6ab28db4bb0776c6bd9b36c542b5e70170412ab2b5bb11a2d67f879f6a54",
+        "inputs": [
+          {
+            "path": "docs/contracts.md",
+            "sha256": "055627878d63bebf742deca140d2628635d45747127b04a3bdde741d1849dd12"
+          }
+        ],
+        "evidenceDigest": "b72d7502c152e6b8d6e2bf161335da32f11208fd27e568c3dea89077697ef637",
+        "receiptDigest": "cf502de52de082ee40c0382b100e8ac8f72189f53407018ebbc4baf9cfa6320c",
+        "recipeDigest": "a14d17754840626191a79bd4528cc71a20034571dc534d776878cbf1f5ec23ec",
+        "outputsDigest": "a7130fd70b01bebea40d4398ae9a360008cb3f3bd990d9c65b1503f6c241e235"
+      },
+      "evidence": {
+        "version": 1,
+        "executionId": "product-zig-d8a03d6c-70bf-4848-a4f6-e7bdf2b1ff1a",
+        "generation": {
+          "version": 1,
+          "executionId": "product-zig-d8a03d6c-70bf-4848-a4f6-e7bdf2b1ff1a",
+          "action": "zevm/contracts-test",
+          "model": "codex-session",
+          "promptSha256": "877877f8605f2ba58a2224f1182dfae868a2c44f99a7c29ba82572af3fa1e781",
+          "taskSha256": "af8a6ab28db4bb0776c6bd9b36c542b5e70170412ab2b5bb11a2d67f879f6a54",
+          "systemSha256": "6f20ae7bda4c4237b01dbc71a4707e14bfbf781b3325b6b8c2f674a324238d60",
+          "inputs": [
+            {
+              "path": "docs/contracts.md",
+              "sha256": "055627878d63bebf742deca140d2628635d45747127b04a3bdde741d1849dd12"
+            }
+          ],
+          "outputs": [
+            {
+              "path": "tests/contracts.test.mjs",
+              "sha256": "a6218a8383d73e2b8df1e6bef2c546400f0a0e3a20ee334c9a52e4d605cc7cd4"
+            }
+          ],
+          "origin": {
+            "executionId": "product-zig-d8a03d6c-70bf-4848-a4f6-e7bdf2b1ff1a",
+            "reused": false,
+            "priorReceiptDigest": null
+          },
+          "recipeDigest": "a14d17754840626191a79bd4528cc71a20034571dc534d776878cbf1f5ec23ec",
+          "outputsDigest": "a7130fd70b01bebea40d4398ae9a360008cb3f3bd990d9c65b1503f6c241e235",
+          "receiptDigest": "cf502de52de082ee40c0382b100e8ac8f72189f53407018ebbc4baf9cfa6320c"
+        },
+        "repairs": [],
+        "checks": [],
+        "effectiveOutputs": [
+          {
+            "path": "tests/contracts.test.mjs",
+            "sha256": "a6218a8383d73e2b8df1e6bef2c546400f0a0e3a20ee334c9a52e4d605cc7cd4"
+          }
+        ],
+        "effectiveOutputsDigest": "a7130fd70b01bebea40d4398ae9a360008cb3f3bd990d9c65b1503f6c241e235",
+        "status": "unverified",
+        "evidenceDigest": "b72d7502c152e6b8d6e2bf161335da32f11208fd27e568c3dea89077697ef637"
+      },
+      "entryDigest": "b6a887fa563ac3cf9132434638cf995290f012ac93cd89486f46b84ebc63a256"
+    },
+    "key1_fd25c4ef04eaaa80f4c8f22ff7ca5cba3f15dee579b9e9d6007d596d955c1a13": {
+      "stepKey": "key1_fd25c4ef04eaaa80f4c8f22ff7ca5cba3f15dee579b9e9d6007d596d955c1a13",
+      "stepId": "integration",
+      "action": "zevm/integration",
+      "language": "zig",
+      "provider": "interactive",
+      "model": "codex-session",
+      "tools": [],
+      "recordedRunId": "flows.companion/generation/85d030b6facf0a3b14cdcd8bafaee8b2ce8172159af0755450423a0f83698f69",
+      "recordedEventSeq": 12,
+      "createdAtMs": 1797489767521,
+      "outputs": [
+        {
+          "path": "src/main.zig",
+          "sha256": "4b8508c328f52cd630cc00361a4a970183fd7cf1bcd23c646accc02db9049772"
+        }
+      ],
+      "meta": {
+        "stepKey": "key1_fd25c4ef04eaaa80f4c8f22ff7ca5cba3f15dee579b9e9d6007d596d955c1a13",
+        "stepId": "integration",
+        "action": "zevm/integration",
+        "language": "zig",
+        "provider": "interactive",
+        "model": "codex-session",
+        "tools": [],
+        "promptSha256": "1aeab64370cc0728a08a42dbe698940e6195e9d0f3f04cdae6024b6768149948",
+        "systemSha256": "6f20ae7bda4c4237b01dbc71a4707e14bfbf781b3325b6b8c2f674a324238d60",
+        "taskSha256": "0b1ebaf5223cddc7bd41f42aaa5e401119435cb91c18d4adbbdc3081f50e34d1",
+        "inputs": [
+          {
+            "path": "docs/integration.md",
+            "sha256": "1fef2bc5c328a3367ff80b1a27cc3b9e3972a47ee2c6e608588c0872e4b22c69"
+          },
+          {
+            "path": "src/contracts.zig",
+            "sha256": "d1ed70a3434cba542f83d9f49f49c66a7bc5a6e18933058b369b8083ed548627"
+          },
+          {
+            "path": "tests/integration.test.mjs",
+            "sha256": "dc7ed28317b4e26f62e20115d94553daed8cb1a884d2102a5c445fee951652b3"
+          }
+        ],
+        "evidenceDigest": "b20020111c6ddc650ccb2ac92d82ef0853871d505f9193c57001504916d76617",
+        "receiptDigest": "b32cf320c1889fa6898ba64cb6bb466e50cbf1eb356c625e6e4728238a41f773",
+        "recipeDigest": "381e7847958c21ba2d70e70ef7ce1ff638c262d8c35af5e4af3d2d51044cd553",
+        "outputsDigest": "ab89faa2eced575aeb96cd308334366a35e0d7ce9bd5d719dd5680fb7b3ebdaa"
+      },
+      "evidence": {
+        "version": 1,
+        "executionId": "product-zig-6f7895db-077d-40ee-944d-23175accaeaa",
+        "generation": {
+          "version": 1,
+          "executionId": "product-zig-6f7895db-077d-40ee-944d-23175accaeaa",
+          "action": "zevm/integration",
+          "model": "codex-session",
+          "promptSha256": "1aeab64370cc0728a08a42dbe698940e6195e9d0f3f04cdae6024b6768149948",
+          "taskSha256": "0b1ebaf5223cddc7bd41f42aaa5e401119435cb91c18d4adbbdc3081f50e34d1",
+          "systemSha256": "6f20ae7bda4c4237b01dbc71a4707e14bfbf781b3325b6b8c2f674a324238d60",
+          "inputs": [
+            {
+              "path": "docs/integration.md",
+              "sha256": "1fef2bc5c328a3367ff80b1a27cc3b9e3972a47ee2c6e608588c0872e4b22c69"
+            },
+            {
+              "path": "src/contracts.zig",
+              "sha256": "d1ed70a3434cba542f83d9f49f49c66a7bc5a6e18933058b369b8083ed548627"
+            },
+            {
+              "path": "tests/integration.test.mjs",
+              "sha256": "dc7ed28317b4e26f62e20115d94553daed8cb1a884d2102a5c445fee951652b3"
+            }
+          ],
+          "outputs": [
+            {
+              "path": "src/main.zig",
+              "sha256": "4b8508c328f52cd630cc00361a4a970183fd7cf1bcd23c646accc02db9049772"
+            }
+          ],
+          "origin": {
+            "executionId": "product-zig-6f7895db-077d-40ee-944d-23175accaeaa",
+            "reused": false,
+            "priorReceiptDigest": null
+          },
+          "recipeDigest": "381e7847958c21ba2d70e70ef7ce1ff638c262d8c35af5e4af3d2d51044cd553",
+          "outputsDigest": "ab89faa2eced575aeb96cd308334366a35e0d7ce9bd5d719dd5680fb7b3ebdaa",
+          "receiptDigest": "b32cf320c1889fa6898ba64cb6bb466e50cbf1eb356c625e6e4728238a41f773"
+        },
+        "repairs": [],
+        "checks": [],
+        "effectiveOutputs": [
+          {
+            "path": "src/main.zig",
+            "sha256": "4b8508c328f52cd630cc00361a4a970183fd7cf1bcd23c646accc02db9049772"
+          }
+        ],
+        "effectiveOutputsDigest": "ab89faa2eced575aeb96cd308334366a35e0d7ce9bd5d719dd5680fb7b3ebdaa",
+        "status": "unverified",
+        "evidenceDigest": "b20020111c6ddc650ccb2ac92d82ef0853871d505f9193c57001504916d76617"
+      },
+      "entryDigest": "6d0149472507ad8d9eedc832cebc8628d48bc9aa1f2979b51c327adf1755e7ae"
+    },
+    "key1_ff42681077235ca117587678ddd747d62abb9c318982bee693d3e92fc567dcf0": {
+      "stepKey": "key1_ff42681077235ca117587678ddd747d62abb9c318982bee693d3e92fc567dcf0",
+      "stepId": "contracts-doc",
+      "action": "zevm/contracts-doc",
+      "language": "language-independent",
+      "provider": "local",
+      "model": "markdown-v1",
+      "tools": [],
+      "recordedRunId": "flows.companion/generation/9d44be805f88f7775def4aaeb659c7bcbb583f13df435dd40a7e28f63fec9929",
+      "recordedEventSeq": 0,
+      "createdAtMs": 1797490321770,
+      "outputs": [
+        {
+          "path": "docs/contracts.md",
+          "sha256": "0d5c320a5f2ef82baca401336d7a86da1e4540f2812d47eb0a58685bba450bce"
+        }
+      ],
+      "meta": {
+        "stepKey": "key1_ff42681077235ca117587678ddd747d62abb9c318982bee693d3e92fc567dcf0",
+        "stepId": "contracts-doc",
+        "action": "zevm/contracts-doc",
+        "language": "language-independent",
+        "provider": "local",
+        "model": "markdown-v1",
+        "tools": [],
+        "promptSha256": "40f57872036a8f4eb193e985c3b8ea5934a5532ac57f093cac4c4727abec68a2",
+        "systemSha256": "6f20ae7bda4c4237b01dbc71a4707e14bfbf781b3325b6b8c2f674a324238d60",
+        "taskSha256": "c8f6b73bd8dc98adc576c24c982a8a4fb568304322cd8ac8f1bab38617235ec8",
+        "inputs": [],
+        "evidenceDigest": "f83e45acbeac11fc5ed8ad61b49ed83ddec17f7e7bde00fd63ed1c4a8bfefaed",
+        "receiptDigest": "7f9b995ff9d8854acbe01524498d60e72bdd92de34495e5baa5280a7cd2705c5",
+        "recipeDigest": "0d87b9735b448e183c82f6697d135fa5b17696e20e55d0297c942dd7e3bd4963",
+        "outputsDigest": "05d84b329a880a525190ecd178cae9dfc6591981be83cfeff79505b09b7e679a"
+      },
+      "evidence": {
+        "version": 1,
+        "executionId": "product-zig-f21adc11-f603-4c7d-b980-8dc1850a907b",
+        "generation": {
+          "version": 1,
+          "executionId": "product-zig-f21adc11-f603-4c7d-b980-8dc1850a907b",
+          "action": "zevm/contracts-doc",
+          "model": "markdown-v1",
+          "promptSha256": "40f57872036a8f4eb193e985c3b8ea5934a5532ac57f093cac4c4727abec68a2",
+          "taskSha256": "c8f6b73bd8dc98adc576c24c982a8a4fb568304322cd8ac8f1bab38617235ec8",
+          "systemSha256": "6f20ae7bda4c4237b01dbc71a4707e14bfbf781b3325b6b8c2f674a324238d60",
+          "inputs": [],
+          "outputs": [
+            {
+              "path": "docs/contracts.md",
+              "sha256": "0d5c320a5f2ef82baca401336d7a86da1e4540f2812d47eb0a58685bba450bce"
+            }
+          ],
+          "origin": {
+            "executionId": "product-zig-f21adc11-f603-4c7d-b980-8dc1850a907b",
+            "reused": false,
+            "priorReceiptDigest": null
+          },
+          "recipeDigest": "0d87b9735b448e183c82f6697d135fa5b17696e20e55d0297c942dd7e3bd4963",
+          "outputsDigest": "05d84b329a880a525190ecd178cae9dfc6591981be83cfeff79505b09b7e679a",
+          "receiptDigest": "7f9b995ff9d8854acbe01524498d60e72bdd92de34495e5baa5280a7cd2705c5"
+        },
+        "repairs": [],
+        "checks": [],
+        "effectiveOutputs": [
+          {
+            "path": "docs/contracts.md",
+            "sha256": "0d5c320a5f2ef82baca401336d7a86da1e4540f2812d47eb0a58685bba450bce"
+          }
+        ],
+        "effectiveOutputsDigest": "05d84b329a880a525190ecd178cae9dfc6591981be83cfeff79505b09b7e679a",
+        "status": "unverified",
+        "evidenceDigest": "f83e45acbeac11fc5ed8ad61b49ed83ddec17f7e7bde00fd63ed1c4a8bfefaed"
+      },
+      "entryDigest": "397918613c4a30c67e1e6bfaee32f8140d63425ebd30de0e06bd9fc2b4ba3452"
+    }
+  }
+}

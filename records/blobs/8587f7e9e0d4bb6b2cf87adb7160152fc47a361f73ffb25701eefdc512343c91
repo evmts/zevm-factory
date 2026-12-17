@@ -1,0 +1,19 @@
+const std = @import("std");
+pub const Ledger = struct {
+    balances: [16]u256 = @splat(0),
+    nonces: [16]u64 = @splat(0),
+    pub fn credit(self: *Ledger, i: usize, n: u256) !void {
+        if (i >= 16) return error.UnknownAccount;
+        self.balances[i] = try std.math.add(u256, self.balances[i], n);
+    }
+    pub fn send(self: *Ledger, i: usize, j: usize, n: u256) !void {
+        if (i >= 16 or j >= 16) return error.UnknownAccount;
+        if (self.balances[i] < n) return error.InsufficientFunds;
+        const nonce = try std.math.add(u64, self.nonces[i], 1);
+        if (i != j) {
+            try self.credit(j, n);
+            self.balances[i] -= n;
+        }
+        self.nonces[i] = nonce;
+    }
+};

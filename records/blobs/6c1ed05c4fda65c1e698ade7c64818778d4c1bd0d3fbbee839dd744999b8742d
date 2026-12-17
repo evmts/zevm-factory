@@ -1,0 +1,5 @@
+# Integration
+
+Implement a native command stream over positional arguments. credit:I:V, send:I:J:V, balance:I, nonce:I, mine, height, snapshot, revert and chainid. Queries print decimal lines to stdout.
+
+[Reference](https://github.com/evmts/zevm/tree/76684002346cd5c49962136ac38a3f576fb801fb/src/rpc/dev_runtime.zig)

@@ -1,0 +1,5 @@
+# State
+
+Ledger has balances of 16 u256 values, nonces of 16 u64s. Export Ledger struct with credit(self,i,v)!void and send(self,from,to,v)!void. Check nonce and arithmetic before any write.
+
+[Reference](https://github.com/evmts/zevm/tree/76684002346cd5c49962136ac38a3f576fb801fb/src/state_diff.zig)

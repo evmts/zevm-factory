@@ -1,0 +1,20 @@
+const std = @import("std");
+const Ledger = @import("state.zig").Ledger;
+const Snapshot = struct { ledger: Ledger, height: u64 };
+pub const Chain = struct {
+    ledger: Ledger = .{},
+    height: u64 = 0,
+    prior: ?Snapshot = null,
+    pub fn snapshot(self: *Chain) void {
+        self.prior = .{ .height = self.height, .ledger = self.ledger };
+    }
+    pub fn revert(self: *Chain) !void {
+        const p = self.prior orelse return error.NoSnapshot;
+        self.ledger = p.ledger;
+        self.height = p.height;
+        self.prior = null;
+    }
+    pub fn mine(self: *Chain) !void {
+        self.height = try std.math.add(u64, self.height, 1);
+    }
+};

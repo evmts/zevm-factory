@@ -1,0 +1,8 @@
+import test from "node:test"
+import assert from "node:assert/strict"
+import {execFileSync} from "node:child_process"
+test("snapshots consume the prior state",()=>{
+ const run=(...args)=>execFileSync("./node-demo",args,{encoding:"utf8",stdio:"pipe"}).trim()
+ assert.equal(run("credit:0:7","snapshot","mine","send:0:1:3","revert","height","balance:0","nonce:0"),"0\n7\n0")
+ assert.throws(()=>run("snapshot","revert","revert"))
+})

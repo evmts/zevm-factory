@@ -1,0 +1,8 @@
+import test from "node:test"
+import assert from "node:assert/strict"
+import {execFileSync} from "node:child_process"
+test("bounded accounts and amounts",()=>{
+ const run=s=>execFileSync("./node-demo",[s],{encoding:"utf8",stdio:"pipe"}).trim()
+ assert.equal(run("balance:0"),"0")
+ for(const bad of ["balance:16","balance:-1","credit:0:"+(1n<<256n),"credit:0:-1","credit:0:1_0"])assert.throws(()=>run(bad))
+})

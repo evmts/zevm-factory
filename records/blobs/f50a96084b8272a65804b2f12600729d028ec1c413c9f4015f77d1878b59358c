@@ -1,0 +1,65 @@
+const std = @import("std");
+pub fn amount(text: []const u8) !u256 {
+    if (text.len == 0) return error.Empty;
+    for (text) |c| if (!std.ascii.isDigit(c)) return error.BadDigit;
+    return std.fmt.parseInt(u256, text, 10);
+}
+pub fn index(text: []const u8) !usize {
+    const n = try amount(text);
+    if (n >= 16) return error.UnknownAccount;
+    return @intCast(n);
+}
+
+pub fn Port(comptime Operation: type) type {
+    return struct {
+        context: *anyopaque,
+        call: *const fn (*anyopaque, Operation, []const u8, std.mem.Allocator) anyerror![]u8,
+        pub fn invoke(self: @This(), op: Operation, input: []const u8, allocator: std.mem.Allocator) ![]u8 {
+            return self.call(self.context, op, input, allocator);
+        }
+    };
+}
+pub const genesis = Port(enum { parse, allocate });
+pub const encoding = Port(enum { decode, encode });
+pub const execution = Port(enum { call, step });
+pub const processor = Port(enum { validate, apply });
+pub const pool = Port(enum { submit, select });
+pub const producer = Port(enum { build, seal });
+pub const canonical = Port(enum { importBlock, reorg });
+pub const database = Port(enum { batch, snapshot });
+pub const trie = Port(enum { update, root });
+pub const proof = Port(enum { verify, read });
+pub const engine = Port(enum { newPayload, forkchoiceUpdated });
+pub const transport = Port(enum { negotiate, request });
+pub const sync = Port(enum { @"resume", commitRange });
+pub const consensus = Port(enum { verifyUpdate, advance });
+pub const light = Port(enum { prove, query });
+pub const fork = Port(enum { pin, rebase });
+pub const rpc = Port(enum { dispatch, subscribe });
+pub const native = Port(enum { create, release });
+pub const browser = Port(enum { invoke, reset });
+pub const observability = Port(enum { record, collect });
+test "ports and command input" {
+    try std.testing.expectError(error.UnknownAccount, index("16"));
+    try std.testing.expectEqual(@as(u256, 42), try amount("42"));
+    try std.testing.expect(@hasDecl(genesis, "invoke"));
+    try std.testing.expect(@hasDecl(encoding, "invoke"));
+    try std.testing.expect(@hasDecl(execution, "invoke"));
+    try std.testing.expect(@hasDecl(processor, "invoke"));
+    try std.testing.expect(@hasDecl(pool, "invoke"));
+    try std.testing.expect(@hasDecl(producer, "invoke"));
+    try std.testing.expect(@hasDecl(canonical, "invoke"));
+    try std.testing.expect(@hasDecl(database, "invoke"));
+    try std.testing.expect(@hasDecl(trie, "invoke"));
+    try std.testing.expect(@hasDecl(proof, "invoke"));
+    try std.testing.expect(@hasDecl(engine, "invoke"));
+    try std.testing.expect(@hasDecl(transport, "invoke"));
+    try std.testing.expect(@hasDecl(sync, "invoke"));
+    try std.testing.expect(@hasDecl(consensus, "invoke"));
+    try std.testing.expect(@hasDecl(light, "invoke"));
+    try std.testing.expect(@hasDecl(fork, "invoke"));
+    try std.testing.expect(@hasDecl(rpc, "invoke"));
+    try std.testing.expect(@hasDecl(native, "invoke"));
+    try std.testing.expect(@hasDecl(browser, "invoke"));
+    try std.testing.expect(@hasDecl(observability, "invoke"));
+}

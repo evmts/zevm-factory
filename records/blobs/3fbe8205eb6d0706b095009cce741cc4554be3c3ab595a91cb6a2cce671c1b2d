@@ -1,0 +1,5 @@
+# Chain
+
+Export Chain with fields ledger, height and methods mine()!void, snapshot() and revert()!void. Save and restore all values atomically, consume the snapshot.
+
+[Reference](https://github.com/evmts/zevm/tree/76684002346cd5c49962136ac38a3f576fb801fb/src/chainstore)

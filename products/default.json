@@ -1,0 +1,15 @@
+{
+  "id": "zevm",
+  "architecture": "local-dev-ledger",
+  "scope": "core",
+  "language": "zig",
+  "files": {
+    "contracts": "src/contracts.zig",
+    "state": "src/state.zig",
+    "chain": "src/chain.zig",
+    "integration": "src/main.zig"
+  },
+  "settings": {
+    "chainId": 31337
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "zevm",
+  "architecture": "local-dev-ledger",
+  "scope": "repository",
+  "language": "zig",
+  "files": {
+    "contracts": "src/contracts.zig",
+    "state": "src/state.zig",
+    "chain": "src/chain.zig",
+    "genesis": "src/genesis.zig",
+    "encoding": "src/encoding.zig",
+    "execution": "src/execution.zig",
+    "processor": "src/processor.zig",
+    "pool": "src/pool.zig",
+    "producer": "src/producer.zig",
+    "canonical": "src/canonical.zig",
+    "database": "src/database.zig",
+    "trie": "src/trie.zig",
+    "proof": "src/proof.zig",
+    "engine": "src/engine.zig",
+    "transport": "src/transport.zig",
+    "sync": "src/sync.zig",
+    "consensus": "src/consensus.zig",
+    "light": "src/light.zig",
+    "fork": "src/fork.zig",
+    "rpc": "src/rpc.zig",
+    "native": "src/native.zig",
+    "browser": "src/browser.zig",
+    "observability": "src/observability.zig",
+    "integration": "src/main.zig"
+  },
+  "settings": {
+    "chainId": 31337
+  },
+  "linkSources": true,
+  "choices": {
+    "contracts": "repository",
+    "integration": "repository"
+  }
+}
