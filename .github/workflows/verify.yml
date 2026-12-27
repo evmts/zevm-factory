@@ -20,7 +20,6 @@ jobs:
         with:
           version: 0.15.2
       - run: bun install --frozen-lockfile --ignore-scripts
-      - run: bun run compile
-      - run: bun run test
+      - run: bun run verify
       - run: node factory.mjs start
       - run: node factory.mjs start --product products/automine.json

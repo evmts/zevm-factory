@@ -6,17 +6,25 @@ A native Zig local development ledger with checked 256-bit transfers, mined bloc
 
 ## Run it
 
-Use Node 24, Bun 1.4.5 and Zig 0.15.2 on PATH. On macOS install the command line tools for the native linker.
+Use Git, Node 26.15.1 and Bun 1.4.5 for the offline checks. GitHub and Smithers run the same command after installation.
 
 ```sh
 bun install --frozen-lockfile --ignore-scripts
-bun run compile
-bun run test
+bun run verify
+```
+
+`bun run verify` compiles the factory, runs the tests and replays the default and automine builds without an author. Expect two run directories and a count of reused actions for each. The Smithers job ends here.
+
+GitHub also verifies the native builds. Put Zig 0.15.2 on PATH and install the command line tools on macOS for the native linker. Run both commands and expect `Verified` before each demo.
+
+```sh
 node factory.mjs start
 node factory.mjs start --product products/automine.json
 ```
 
-Each command after the tests builds in a fresh workspace, runs Smithers CI and prints a working example. Try `./node-demo credit:0:80 snapshot send:0:1:25 balance:1 height revert balance:0` inside the CI workspace. The independent gate compares 96 transfers with a second balance and nonce model, tests uint256 bounds and rejects overdrafts.
+Each generated test file must run at least one passing test. Failures, skips and TODOs fail the unit gate. If verification stops, inspect the first failing command and the run directory printed under `.vibe`. For a failed gate, read `ci-report.json` there, fix the cause and rerun the checks.
+
+Try `./node-demo credit:0:80 snapshot send:0:1:25 balance:1 height revert balance:0` inside the CI workspace. The independent gate compares 96 transfers with a second balance and nonce model, tests uint256 bounds and rejects overdrafts.
 
 | Profile | Actions | What is available |
 | --- | ---: | --- |

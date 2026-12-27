@@ -30,6 +30,7 @@
   "scripts": {
     "compile": "node compile.mjs",
     "test": "node compile.mjs && node --test tests/*.test.mjs",
+    "verify": "bun run test && node factory.mjs build && node factory.mjs build --product products/automine.json",
     "ci": "node factory.mjs ci",
     "plan": "node factory.mjs plan",
     "start": "node factory.mjs start"
