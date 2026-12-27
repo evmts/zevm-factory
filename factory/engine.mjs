@@ -167,6 +167,13 @@ export async function runFactory({
   const startMs = performance.now()
   const stepReports = new Map()
   const misses = []
+  // Interrupting the flow does not stop an author call that is already running.
+  const inFlight = []
+  const track = (run) => {
+    const step = run()
+    inFlight.push(step)
+    return step
+  }
 
   try {
     // Hydrate portable seed records into @smthrs/step-cache CacheStore + @smthrs/artifacts ArtifactStore.
@@ -187,7 +194,7 @@ export async function runFactory({
       return action.toLayer(
         () =>
           Effect.tryPromise({
-            try: async () => {
+            try: () => track(async () => {
               const stepStart = performance.now()
               // 1. Read ONLY declared upstream artifacts from clean workDir.
               const upstreamFiles = step.reads.map((relPath) => {
@@ -393,7 +400,7 @@ export async function runFactory({
               stepReports.set(step.id, report)
               if (onStep) onStep(report)
               return outputHash
-            },
+            }),
             catch: (err) => (err instanceof Error ? err.message : String(err)),
           }),
         { implementationVersion: FACTORY_VERSION },
@@ -476,6 +483,8 @@ export async function runFactory({
     })
     return report
   } catch (err) {
+    // Let running steps save their output before the store closes and records are sealed.
+    await Promise.allSettled(inFlight)
     // Persist diagnostic miss/failure trace for auditability even on fail-closed exit.
     const failureReport = {
       schema: "smithers-product-factory/run-report/v1",

@@ -77,8 +77,9 @@ export function gates(cwd, product) {
     async unit() {
       const files = readdirSync(join(cwd, "tests")).map((x) => "tests/" + x)
       const result = await node("--test", "--test-reporter=tap", ...files)
-      const count = Number(result.match(/# pass (\d+)/)?.[1] ?? 0)
-      if (count < files.length || !result.includes("# skipped 0")) throw Error("Missing tests")
+      const count = Number(result.match(/^# pass (\d+)$/m)?.[1] ?? 0)
+      if (count < files.length || !/^# skipped 0$/m.test(result) || !/^# todo 0$/m.test(result))
+        throw Error("Missing tests")
       return count
     },
     async acceptance() {

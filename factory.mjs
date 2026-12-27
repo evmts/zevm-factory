@@ -12,7 +12,7 @@ async function main() {
     allowPositionals: true,
     options: {
       ...Object.fromEntries(
-        "choice product packets answers agent model jobs limit records out port"
+        "choice product packets answers agent model jobs limit records out"
           .split(" ")
           .map((k) => [k, { type: "string" }]),
       ),
@@ -29,7 +29,6 @@ async function main() {
     "Usage: node factory.mjs plan|build|record|ci|start [--product products/default.json]",
   )
   const product = JSON.parse(read(v.product ?? "products/default.json"))
-  if (v.port) assert(cmd === "start" && Number.isSafeInteger(+v.port) && +v.port > 0 && +v.port <= 65535)
   if (v.choice) {
     product.choices = { ...product.choices }
     for (const pair of v.choice.split(",")) {
@@ -48,14 +47,15 @@ async function main() {
     jobs: Number(v.jobs ?? 4),
     limit: Number(v.limit ?? 0),
   })
-  if (v.records && !v.agent && !v.model && existsSync(v.records + ".identity.json")) {
-    const identity = JSON.parse(read(v.records + ".identity.json"))
+  const seedDir = resolve(v.cold ? ".vibe/unseeded" : (v.records ?? "records"))
+  const identityFile = v.records && !v.cold && seedDir + ".identity.json"
+  if (identityFile && !v.agent && !v.model && existsSync(identityFile)) {
+    const identity = JSON.parse(read(identityFile))
     assert(["interactive", "agent-cli"].includes(identity.provider) && Array.isArray(identity.tools))
     if (cmd === "record" && identity.provider === "agent-cli")
       throw Error("Pass the original --agent, --model and --limit to continue CLI authorship")
     author.identity = identity
   }
-  const seedDir = resolve(v.cold ? ".vibe/unseeded" : (v.records ?? "records"))
   const expectedSeedDigest = v.cold ? null : read(seedDir + ".sha256")
   if (v.cold) assert(!existsSync(seedDir))
   else {
@@ -88,6 +88,11 @@ async function main() {
   const writeSeedDir = cmd === "record" ? join(outDir, "records") : null
   if (writeSeedDir && !v.cold) cpSync(seedDir, writeSeedDir, { recursive: true })
   console.log("Run", outDir)
+  const sealRecords = () => {
+    const { manifestSha256 } = verifySeedDir(writeSeedDir)
+    save(writeSeedDir + ".identity.json", author.identity)
+    writeFileSync(writeSeedDir + ".sha256", manifestSha256 + "\n", { flag: "wx" })
+  }
   const result = await runFactory({
     product,
     mode: writeSeedDir ? "record" : "replay",
@@ -98,11 +103,20 @@ async function main() {
     testsOnly: v.interfaces ? "interfaces" : v["tests-only"],
     persistArtifacts: v["persist-artifacts"],
     author,
+  }).catch((error) => {
+    // Seal completed steps so a retry can reuse them. The run still fails.
+    if (writeSeedDir && existsSync(join(writeSeedDir, "manifest.json"))) {
+      try {
+        sealRecords()
+        console.log("Recording failed. Completed records", writeSeedDir)
+      } catch (e) {
+        console.error("Could not seal completed records: " + e.message)
+      }
+    }
+    throw error
   })
   if (writeSeedDir) {
-    const { manifestSha256 } = verifySeedDir(writeSeedDir)
-    writeFileSync(writeSeedDir + ".sha256", manifestSha256 + "\n")
-    save(writeSeedDir + ".identity.json", author.identity)
+    sealRecords()
     console.log("Review generated code before CI. Records", writeSeedDir)
   }
   console.log(
@@ -120,14 +134,15 @@ async function main() {
   )
   if (cmd === "ci" || cmd === "start") {
     const report = await verify(product, result, cmd === "start")
-    console.log("Verified", report.checks, Math.round(report.totalMs) + "ms")
+    console.log("Verified", report.checks, Math.round(report.elapsedMs) + "ms")
     if (cmd === "start") {
       const { start } = await import("./project.mjs")
-      await start(result.workDir, Number(v.port ?? 0))
+      await start(result.workDir)
     }
   }
 }
 main().catch((e) => {
-  console.error(String(e.message || e).slice(0, 1200))
+  const message = String(e.message || e)
+  console.error(message.length > 3000 ? message.slice(0, 200) + "…\n" + message.slice(-2700) : message)
   process.exitCode = 1
 })

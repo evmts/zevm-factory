@@ -15,12 +15,12 @@ export async function verify(product, report, launch = false) {
   const start = performance.now(),
     { workDir: cwd, files } = report
   const checks = {},
-    timings = {}
+    timings = {},
+    errors = {}
   const audit = () => {
     for (const [path, hash] of Object.entries(files))
       assert.equal(sha256(readFileSync(join(cwd, path))), hash, "Changed input " + path)
   }
-  audit()
   const jobs = gates(cwd, product, launch)
   assert(Object.keys(jobs)[0] === "compile" && Object.keys(jobs).length > 1)
   const plan = verification(Object.keys(jobs).slice(1), Object.keys(files))
@@ -35,7 +35,10 @@ export async function verify(product, report, launch = false) {
             timings[id] = performance.now() - t
             return id
           },
-          catch: (e) => id + " " + String(e.message || e),
+          catch: (e) => {
+            errors[id] = String(e?.message || e)
+            return id + " " + errors[id]
+          },
         }),
       { implementationVersion: FACTORY_VERSION },
     ),
@@ -60,14 +63,19 @@ export async function verify(product, report, launch = false) {
     passed: false,
   }
   try {
+    audit()
     await Effect.runPromise(plan.flow.execute({}, { executionId }).pipe(Effect.provide(runtime)))
     assert.deepEqual(Object.keys(checks).sort(), Object.keys(jobs).sort())
     audit()
-    result.totalMs = performance.now()
     result.passed = true
     return result
+  } catch (e) {
+    if (!Object.keys(errors).length) errors.verify = String(e?.message || e)
+    result.errors = errors
+    throw e
   } finally {
     result.elapsedMs = performance.now() - start
+    if (result.passed) result.totalMs = result.elapsedMs
     writeFileSync(join(cwd, "..", "ci-report.json"), JSON.stringify(result, null, 2) + "\n")
   }
 }
