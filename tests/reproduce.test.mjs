@@ -1,6 +1,6 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import { mkdtempSync, writeFileSync, symlinkSync, rmSync } from 'node:fs'
+import { mkdtempSync, mkdirSync, writeFileSync, symlinkSync, rmSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { execFileSync } from 'node:child_process'
@@ -45,6 +45,17 @@ test('comparison reads the remote tracking revision and rejects another project'
   assert.equal(compare(reference(d).files,snapshot(d)).equal,false)
   git('remote','set-url','origin','https://github.com/test/wrong.git')
   assert.throws(()=>reference(d),/Expected origin/)
+})
+
+test('snapshot skips source-like files beneath excluded directories', t => {
+  const dir = mkdtempSync(join(tmpdir(),'factory-skip-'))
+  t.after(()=>rmSync(dir,{recursive:true,force:true}))
+  writeFileSync(join(dir,'visible.mjs'),'export default true\n')
+  for (const name of ['node_modules','.git','__pycache__','.zig-cache','.vibe']) {
+    mkdirSync(join(dir,name))
+    writeFileSync(join(dir,name,'hidden.mjs'),'export default false\n')
+  }
+  assert.deepEqual([...snapshot(dir).keys()],['visible.mjs'])
 })
 
 test('comparison reports empty source inventories as unequal', () => {
