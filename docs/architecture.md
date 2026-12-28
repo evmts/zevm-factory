@@ -32,3 +32,11 @@ Use `node factory.mjs plan --product products/repository.json`. The contract cov
 | [native](../prompts/native.md) | Define library lifecycle, byte ownership and status mapping for native and Node hosts. | [src/c_bindings.zig](https://github.com/evmts/zevm/tree/76684002346cd5c49962136ac38a3f576fb801fb/src/c_bindings.zig) |
 | [browser](../prompts/browser.md) | Expose an allocation-safe WebAssembly reactor with explicit host callbacks and reset. | [src/browser.zig](https://github.com/evmts/zevm/tree/76684002346cd5c49962136ac38a3f576fb801fb/src/browser.zig) |
 | [observability](../prompts/observability.md) | Record per-stage timings, canonical head, validation failures and bounded trace export. | [src/metrics.zig](https://github.com/evmts/zevm/tree/76684002346cd5c49962136ac38a3f576fb801fb/src/metrics.zig) |
+
+## Tested examples
+
+<!-- smithers:examples -->
+- The comparison uses the fetched upstream revision and rejects a different repository. [Test](../tests/reproduce.test.mjs#L32)
+- Editing only a generated test changes the comparison even when the implementation is identical. [Test](../tests/reproduce.test.mjs#L72)
+<!-- tests ddfe1e0e5ce7f0b87d75a8960cce7bc937366e2f44f1ebea356807741f70e11d -->
+<!-- /smithers:examples -->
