@@ -13,7 +13,7 @@ bun install --frozen-lockfile --ignore-scripts
 bun run verify
 ```
 
-`bun run verify` compiles the factory, runs the tests and replays the default and automine builds without an author. Expect two run directories and a count of reused actions for each. The Smithers job ends here.
+`bun run verify` compiles the factory, runs the tests and replays the default and automine builds without an author. Expect two run directories and a count of reused actions for each. Smithers runs the two parts, `bun run test` and `bun run build`, as separate jobs.
 
 GitHub also verifies the native builds. Put Zig 0.15.2 on PATH and install the command line tools on macOS for the native linker. Run both commands and expect `Verified` before each demo.
 
