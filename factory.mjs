@@ -12,10 +12,11 @@ async function main() {
     allowPositionals: true,
     options: {
       ...Object.fromEntries(
-        "choice product packets answers agent model jobs limit records out"
+        "product packets answers agent model jobs limit records out"
           .split(" ")
           .map((k) => [k, { type: "string" }]),
       ),
+      choice: { type: "string", multiple: true },
       reviewed: { type: "boolean" },
       cold: { type: "boolean" },
       "persist-artifacts": { type: "boolean" },
@@ -29,9 +30,12 @@ async function main() {
     "Usage: node factory.mjs plan|build|record|ci|start [--product products/default.json]",
   )
   const product = JSON.parse(read(v.product ?? "products/default.json"))
-  if (v.choice) {
-    product.choices = { ...product.choices }
-    for (const pair of v.choice.split(",")) {
+  for (const choice of v.choice ?? []) {
+    if (choice === "") {
+      continue
+    }
+    product.choices ??= {}
+    for (const pair of choice.split(",")) {
       assert(/^[a-z][a-z0-9_-]*=[a-z][a-z0-9_-]*$/.test(pair), "Use --choice lane=decision")
       const [lane, decision] = pair.split("=")
       product.choices[lane] = decision
