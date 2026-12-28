@@ -22,7 +22,7 @@ node factory.mjs start
 node factory.mjs start --product products/automine.json
 ```
 
-Each generated test file must run at least one passing test. Failures, skips and TODOs fail the unit gate. If verification stops, inspect the first failing command and the run directory printed under `.vibe`. For a failed gate, read `ci-report.json` there, fix the cause and rerun the checks.
+Each generated test file must run at least one passing test. Failures, skips and TODOs fail the unit gate. The reporter keeps the first failure even when later tests print long logs. If verification stops, inspect the first failing command and the run directory printed under `.vibe`. For a failed gate, read `ci-report.json` there, fix the cause and rerun the checks.
 
 Try `./node-demo credit:0:80 snapshot send:0:1:25 balance:1 height revert balance:0` inside the CI workspace. The independent gate compares 96 transfers with a second balance and nonce model, tests uint256 bounds and rejects overdrafts.
 
